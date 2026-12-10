@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100d13">
+  <meta name="description" content="KSG DOTA — справочник по режиму Midway of Madness из Dark Carnival Act II">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <title>KSG DOTA — Балаган безумия</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">D2</div>
+    <div class="brand-copy"><strong>KSG DOTA</strong><span>DARK CARNIVAL · ACT II</span></div>
+    <div class="sync-pill"><i></i><span id="sync-label">База v0.2</span></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-kicker">СПРАВОЧНИК РЕЖИМА</div>
+      <h1>Балаган<br><em>безумия</em></h1>
+      <p>Midway of Madness · кооперативный PvE-рогалик на четверых.</p>
+      <div class="hero-art" aria-hidden="true"><span>☠</span><b>КАРНАВАЛ</b></div>
+    </section>
+    <nav class="tabs" aria-label="Разделы">
+      <button class="tab active" data-view="home">Обзор</button>
+      <button class="tab" data-view="heroes">Герои</button>
+      <button class="tab" data-view="souvenirs">Сувениры</button>
+      <button class="tab" data-view="bosses">Боссы</button>
+      <button class="tab" data-view="guide">Прохождение</button>
+      <button class="tab" data-view="sources">Источники</button>
+    </nav>
+
+    <section id="view-home" class="view">
+      <div class="section-head"><div><small>БАЗА ЗНАНИЙ</small><h2>Что внутри режима</h2></div><span class="live-dot">●</span></div>
+      <div class="stats">
+        <div><b>4</b><span>игрока в команде</span></div>
+        <div><b>31</b><span>герой в ростере*</span></div>
+        <div><b>7.42b</b><span>версия данных*</span></div>
+      </div>
+      <div class="tiles">
+        <button class="tile" data-go="heroes"><span>♟</span><b>Герои</b><small>Полный список ростера</small></button>
+        <button class="tile" data-go="souvenirs"><span>✦</span><b>Сувениры</b><small>Эффекты и пулы</small></button>
+        <button class="tile" data-go="bosses"><span>☠</span><b>Боссы</b><small>Подтверждённые сведения</small></button>
+        <button class="tile" data-go="guide"><span>↻</span><b>Прохождение</b><small>Структура забега</small></button>
+      </div>
+      <div class="notice"><b>Статус данных</b><p>Это первая наполненная версия. Список героев и базовые правила собраны по источникам ниже. Подробные характеристики, полный каталог сувениров и точные механики боссов добавляются отдельно и будут помечаться патчем и датой проверки.</p></div>
+      <div class="section-head"><div><small>ЖУРНАЛ</small><h2>Последние изменения</h2></div></div>
+      <div id="official-news" class="list"></div><div id="updates-list" class="list"></div>
+      <p class="footnote">* По стороннему справочнику, проверенному 10 декабря 2026 г. Числа могут измениться после обновлений игры.</p>
+    </section>
+
+    <section id="view-heroes" class="view hidden">
+      <div class="section-head"><div><small>РОСТЕР РЕЖИМА</small><h2>Герои</h2></div></div>
+      <input class="search" id="hero-search" type="search" placeholder="Поиск героя…">
+      <div class="filters" id="hero-filters">
+        <button class="filter active" data-filter="all">Все</button><button class="filter" data-filter="free">Бесплатные</button><button class="filter" data-filter="unlock">За шестерёнки</button>
+      </div>
+      <div class="muted" id="hero-count"></div>
+      <div id="heroes-list" class="list"></div>
+    </section>
+
+    <section id="view-souvenirs" class="view hidden">
+      <div class="section-head"><div><small>КОЛЛЕКЦИЯ ЭФФЕКТОВ</small><h2>Сувениры</h2></div></div>
+      <input class="search" id="souvenir-search" type="search" placeholder="Поиск сувенира…">
+      <div id="souvenirs-list" class="list"></div>
+      <div class="notice"><b>Как устроены пулы</b><p>Сторонний справочник описывает Main Pool (включая эксклюзивные сувениры героя) и Flex Pool с общими утилитарными эффектами. Полный каталог из 184 позиций пока не перенесён.</p></div>
+    </section>
+
+    <section id="view-bosses" class="view hidden">
+      <div class="section-head"><div><small>ФИНАЛЬНЫЕ ВСТРЕЧИ</small><h2>Боссы</h2></div></div>
+      <div id="bosses-list" class="list"></div>
+      <div class="notice"><b>Важно</b><p>Не публикуем неподтверждённые названия, фазы или цифры урона. Детальные карточки боссов будут добавлены после сверки с игровыми данными и актуальными гайдами.</p></div>
+    </section>
+
+    <section id="view-guide" class="view hidden">
+      <div class="section-head"><div><small>ОСНОВЫ</small><h2>Как проходит забег</h2></div></div>
+      <div id="guide-list" class="list"></div>
+      <div class="notice"><b>Совет по команде</b><p>Собирайте состав с разными задачами: передняя линия, зачистка волн, урон по боссу и поддержка. Это общая рекомендация по ролям, а не гарантированно лучший состав.</p></div>
+    </section>
+
+    <section id="view-sources" class="view hidden">
+      <div class="section-head"><div><small>ПРОВЕРКА</small><h2>Источники и версия</h2></div></div>
+      <div id="sources-list" class="list"></div>
+      <div class="notice"><b>Автообновление</b><p>Сейчас приложение содержит встроенный снимок справочных данных. Автоматический сбор и проверка новых патчей ещё не подключены. Кнопка ниже проверяет только файл версии приложения, не игровые данные.</p></div>
+      <button class="primary" id="check-update">Проверить версию приложения</button>
+      <div id="app-update-result" class="muted"></div>
+    </section>
+  </main>
+  <footer><span>KSG DOTA</span><span>НЕОФИЦИАЛЬНЫЙ ФАН-ПРОЕКТ</span></footer>
+  <script src="./app.js"></script>
+</body>
+</html>
