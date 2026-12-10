@@ -1,0 +1,11 @@
+{
+  "name": "KSG DOTA — Тёмный карнавал",
+  "short_name": "KSG DOTA",
+  "description": "Справочник по режиму Тёмный карнавал в Dota 2",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100d13",
+  "theme_color": "#100d13",
+  "icons": []
+}
