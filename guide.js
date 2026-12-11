@@ -54,17 +54,6 @@ function setSection(part, heading, html) {
   const h = $("h3",section);
   if (h) h.textContent = heading;
 }
-  function setSection(part, heading, html) {
-    const section = sectionByText(part);
-    if (!section) return;
-    section.querySelectorAll(":scope > .ref-section-content").forEach(x=>x.remove());
-    const wrap = document.createElement("div");
-    wrap.className = "ref-section-content";
-    wrap.innerHTML = html;
-    section.append(wrap);
-    const h = $("h3",section);
-    if (h) h.textContent = heading;
-  }
   function render(name) {
     const p = profileFor(name);
     setSection("ПОПУЛЯРНЫЕ ПРЕДМЕТЫ","▤ СБОРКА · ПРЕДМЕТЫ ГЕРОЯ",itemMarkup(name));
