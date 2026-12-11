@@ -1,10 +1,12 @@
 {
-  "name": "KSG DOTA — Балаган безумия",
-  "short_name": "KSG DOTA",
+  "name": "POKROV DOTA — Балаган безумия",
+  "short_name": "POKROV DOTA",
+  "description": "Справочник по The Midway of Madness",
+  "lang": "ru",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#100d13",
   "theme_color": "#100d13",
-  "lang": "ru",
-  "description": "Справочник по Midway of Madness из Dark Carnival Act II"
+  "icons": []
 }
