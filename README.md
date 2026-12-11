@@ -14,17 +14,6 @@
 - Midway of Madness Compendium (сторонний): https://midwaymadness.org/
 - StatsDota (сторонняя статистика): https://statsdota.com/en/events/balagan-bezumiya
 
-Ростер и начальная подборка сувениров перенесены из предыдущей версии проекта и требуют сверки с актуальным патчем. Неофициальные данные не являются подтверждёнными Valve.
-
-## Автоматические новости
-- Workflow: `.github/workflows/update-dota-news.yml`
-- Запуск каждые 6 часов (cron UTC) и вручную через Actions.
-- Скрипт: `scripts/sync-steam-news.mjs`.
-- Результат: `data/steam-news.json`.
-- Источник: публичный Steam Web API для Dota 2 (AppID 570).
-- Для коммитов workflow требуется Settings → Actions → General → Workflow permissions → Read and write permissions.
-
-
 Адрес GitHub Pages останется прежним: https://ponos21aga-cloud.github.io/Ksg-dots/
 
 ## Установка на iPhone
