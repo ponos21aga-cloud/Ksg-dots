@@ -1,131 +1,131 @@
 {
   "source": "StatsDota + Midway of Madness Compendium",
-  "checkedAt": "2026-12-11T01:08:01.953Z",
+  "checkedAt": "2026-12-11T01:14:08.076Z",
   "pages": {
     "meta": {
       "url": "https://statsdota.com/en/events/balagan-bezumiya/meta",
       "title": "Midway of Madness meta: best heroes and items",
-      "text": "Home/Midway of Madness/MetaMidway of Madness meta: best heroes and itemsWho is strongest in the Dark Carnival co-op mode, what winners build and who to start with. Everything is counted from real runs in the Steam Web API, nothing is made up.Overview and heroesMeta and best heroesItems and recipesIn shortBest heroes by team win share: Largo (59.5%), Legion Commander (57.4%) and Marci (56.8%).A new player can start with the heroes that are unlocked from the beginning: Legion Commander, Hoodwink and Timbersaw.Items teams win with most often: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze.Best heroes in Midway of MadnessRanked by the lower bound of the 95% interval of the team win share: the more runs and the higher the share, the higher the hero. Heroes with a small sample are left out.1.LargoTopwin share 59.5% · 23,685 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →2.Legion CommanderTopUnlocked from startwin share 57.4% · 100,257 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →3.MarciTopwin share 56.8% · 16,288 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →4.MiranaStrongwin share 55.8% · 18,387 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →5.HoodwinkStrongUnlocked from startwin share 55.2% · 68,790 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →6.VenomancerStrongwin share 55.0% · 42,597 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →7.TimbersawUnlocked from startwin share 54.1% · 65,695 runsItems: Kaya and Sange, Aghanim's Scepter, Shiva's Guard, Guardian GreavesGuide: skills and items →8.Dark SeerUnlocked from startwin share 53.9% · 58,192 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →9.Muertawin share 53.2% · 58,290 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →10.KunkkaUnlocked from startwin share 52.8% · 90,702 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →Best items and relicsItems by team win share, adjusted for sample size. Consumables and scrolls are not counted. Names with a recipe link to the item page.1. Ballistarecipewin share 79.5% · 46,525 runs2. Parasmawin share 79.0% · 32,883 runs3. Timeless Relicrecipewin share 78.1% · 38,044 runs4. Spell Prismrecipewin share 77.4% · 72,992 runs5. Watcher's Gazerecipewin share 75.5% · 74,915 runs6. Tridentrecipewin share 74.8% · 27,716 runs7. Treads of Ermacorrecipewin share 74.6% · 82,306 runs8. Wand Of The Brinewin share 73.4% · 29,636 runs9. Slippers of the Abyssrecipewin share 73.2% · 50,035 runs10. Paladin Swordrecipewin share 72.9% · 44,780 runsWhat to buy firstIn short and mid-length runs players most often end with: Boots of Speed, Power Treads, Phase Boots, Morbid Mask, Gloves of Haste and Crystalys. The Steam API does not give the buying order; these are the most common items at the end of a run.How to read the numbersA high win share for a late item does not mean the item causes the win: expensive items are built in long runs, and wins only happen in long runs. The API does not show difficulty, souvenirs or upgrades, so the numbers are approximate.Sample: 306,430 runs, updated December 11.RelatedMidway of Madness overview: heroes, rules, difficultiesAll items and relics with recipesFAQWho is the best hero in Midway of Madness?▾In our sample the best heroes by team win share are: Largo (59.5%), Legion Commander (57.4%) and Marci (56.8%). This is no guarantee of a win: the API does not show difficulty or player skill.Which items should I build in Midway of Madness?▾Runs most often end in a win when the build includes: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze. Recipes and costs of every item are on the Items and recipes page.Who should a new player start with in Midway of Madness?▾Eight heroes are unlocked from the start. In our stats the best of them are: Legion Commander, Hoodwink and Timbersaw.Where does the meta data come from?▾From the Steam Web API: StatsDota takes a sample of fresh runs of the mode, counts hero win share and item frequency and refreshes the data every 10 minutes.",
+      "text": "Home/Midway of Madness/MetaMidway of Madness meta: best heroes and itemsWho is strongest in the Dark Carnival co-op mode, what winners build and who to start with. Everything is counted from real runs in the Steam Web API, nothing is made up.Overview and heroesMeta and best heroesItems and recipesIn shortBest heroes by team win share: Largo (59.5%), Legion Commander (57.4%) and Marci (56.8%).A new player can start with the heroes that are unlocked from the beginning: Legion Commander, Hoodwink and Timbersaw.Items teams win with most often: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze.Best heroes in Midway of MadnessRanked by the lower bound of the 95% interval of the team win share: the more runs and the higher the share, the higher the hero. Heroes with a small sample are left out.1.LargoTopwin share 59.5% · 23,711 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →2.Legion CommanderTopUnlocked from startwin share 57.4% · 100,342 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →3.MarciTopwin share 56.8% · 16,300 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →4.MiranaStrongwin share 55.8% · 18,397 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →5.HoodwinkStrongUnlocked from startwin share 55.2% · 68,858 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →6.VenomancerStrongwin share 55.0% · 42,622 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →7.TimbersawUnlocked from startwin share 54.1% · 65,747 runsItems: Kaya and Sange, Aghanim's Scepter, Shiva's Guard, Guardian GreavesGuide: skills and items →8.Dark SeerUnlocked from startwin share 53.9% · 58,238 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →9.Muertawin share 53.2% · 58,347 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →10.KunkkaUnlocked from startwin share 52.8% · 90,784 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →Best items and relicsItems by team win share, adjusted for sample size. Consumables and scrolls are not counted. Names with a recipe link to the item page.1. Ballistarecipewin share 79.5% · 46,569 runs2. Parasmawin share 79.0% · 32,904 runs3. Timeless Relicrecipewin share 78.1% · 38,074 runs4. Spell Prismrecipewin share 77.4% · 73,075 runs5. Watcher's Gazerecipewin share 75.4% · 74,987 runs6. Tridentrecipewin share 74.7% · 27,760 runs7. Treads of Ermacorrecipewin share 74.6% · 82,452 runs8. Wand Of The Brinewin share 73.4% · 29,656 runs9. Slippers of the Abyssrecipewin share 73.2% · 50,100 runs10. Paladin Swordrecipewin share 72.9% · 44,822 runsWhat to buy firstIn short and mid-length runs players most often end with: Boots of Speed, Power Treads, Phase Boots, Morbid Mask, Gloves of Haste and Crystalys. The Steam API does not give the buying order; these are the most common items at the end of a run.How to read the numbersA high win share for a late item does not mean the item causes the win: expensive items are built in long runs, and wins only happen in long runs. The API does not show difficulty, souvenirs or upgrades, so the numbers are approximate.Sample: 306,770 runs, updated December 11.RelatedMidway of Madness overview: heroes, rules, difficultiesAll items and relics with recipesFAQWho is the best hero in Midway of Madness?▾In our sample the best heroes by team win share are: Largo (59.5%), Legion Commander (57.4%) and Marci (56.8%). This is no guarantee of a win: the API does not show difficulty or player skill.Which items should I build in Midway of Madness?▾Runs most often end in a win when the build includes: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze. Recipes and costs of every item are on the Items and recipes page.Who should a new player start with in Midway of Madness?▾Eight heroes are unlocked from the start. In our stats the best of them are: Legion Commander, Hoodwink and Timbersaw.Where does the meta data come from?▾From the Steam Web API: StatsDota takes a sample of fresh runs of the mode, counts hero win share and item frequency and refreshes the data every 10 minutes.",
       "images": [
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/largo.png",
           "alt": "Largo",
           "title": "",
-          "context": "1.LargoTopwin share 59.5% · 23,685 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →"
+          "context": "1.LargoTopwin share 59.5% · 23,711 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png",
           "alt": "Legion Commander",
           "title": "",
-          "context": "2.Legion CommanderTopUnlocked from startwin share 57.4% · 100,257 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →"
+          "context": "2.Legion CommanderTopUnlocked from startwin share 57.4% · 100,342 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/marci.png",
           "alt": "Marci",
           "title": "",
-          "context": "3.MarciTopwin share 56.8% · 16,288 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →"
+          "context": "3.MarciTopwin share 56.8% · 16,300 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
           "alt": "Mirana",
           "title": "",
-          "context": "4.MiranaStrongwin share 55.8% · 18,387 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →"
+          "context": "4.MiranaStrongwin share 55.8% · 18,397 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png",
           "alt": "Hoodwink",
           "title": "",
-          "context": "5.HoodwinkStrongUnlocked from startwin share 55.2% · 68,790 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →"
+          "context": "5.HoodwinkStrongUnlocked from startwin share 55.2% · 68,858 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/venomancer.png",
           "alt": "Venomancer",
           "title": "",
-          "context": "6.VenomancerStrongwin share 55.0% · 42,597 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →"
+          "context": "6.VenomancerStrongwin share 55.0% · 42,622 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png",
           "alt": "Timbersaw",
           "title": "",
-          "context": "7.TimbersawUnlocked from startwin share 54.1% · 65,695 runsItems: Kaya and Sange, Aghanim's Scepter, Shiva's Guard, Guardian GreavesGuide: skills and items →"
+          "context": "7.TimbersawUnlocked from startwin share 54.1% · 65,747 runsItems: Kaya and Sange, Aghanim's Scepter, Shiva's Guard, Guardian GreavesGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_seer.png",
           "alt": "Dark Seer",
           "title": "",
-          "context": "8.Dark SeerUnlocked from startwin share 53.9% · 58,192 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →"
+          "context": "8.Dark SeerUnlocked from startwin share 53.9% · 58,238 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/muerta.png",
           "alt": "Muerta",
           "title": "",
-          "context": "9.Muertawin share 53.2% · 58,290 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →"
+          "context": "9.Muertawin share 53.2% · 58,347 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/kunkka.png",
           "alt": "Kunkka",
           "title": "",
-          "context": "10.KunkkaUnlocked from startwin share 52.8% · 90,702 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →"
+          "context": "10.KunkkaUnlocked from startwin share 52.8% · 90,784 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →"
         },
         {
           "src": "https://statsdota.com/dota/items/ballista.png",
           "alt": "Ballista",
           "title": "",
-          "context": "1. Ballistarecipewin share 79.5% · 46,525 runs"
+          "context": "1. Ballistarecipewin share 79.5% · 46,569 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/devastator.png",
           "alt": "Parasma",
           "title": "",
-          "context": "2. Parasmawin share 79.0% · 32,883 runs"
+          "context": "2. Parasmawin share 79.0% · 32,904 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/timeless_relic.png",
           "alt": "Timeless Relic",
           "title": "",
-          "context": "3. Timeless Relicrecipewin share 78.1% · 38,044 runs"
+          "context": "3. Timeless Relicrecipewin share 78.1% · 38,074 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/spell_prism.png",
           "alt": "Spell Prism",
           "title": "",
-          "context": "4. Spell Prismrecipewin share 77.4% · 72,992 runs"
+          "context": "4. Spell Prismrecipewin share 77.4% · 73,075 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/watchers_gaze.png",
           "alt": "Watcher's Gaze",
           "title": "",
-          "context": "5. Watcher's Gazerecipewin share 75.5% · 74,915 runs"
+          "context": "5. Watcher's Gazerecipewin share 75.4% · 74,987 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/trident.png",
           "alt": "Trident",
           "title": "",
-          "context": "6. Tridentrecipewin share 74.8% · 27,716 runs"
+          "context": "6. Tridentrecipewin share 74.7% · 27,760 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/treads_of_ermacor.png",
           "alt": "Treads of Ermacor",
           "title": "",
-          "context": "7. Treads of Ermacorrecipewin share 74.6% · 82,306 runs"
+          "context": "7. Treads of Ermacorrecipewin share 74.6% · 82,452 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/wand_of_the_brine.png",
           "alt": "Wand Of The Brine",
           "title": "",
-          "context": "8. Wand Of The Brinewin share 73.4% · 29,636 runs"
+          "context": "8. Wand Of The Brinewin share 73.4% · 29,656 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/slippers_of_the_abyss.png",
           "alt": "Slippers of the Abyss",
           "title": "",
-          "context": "9. Slippers of the Abyssrecipewin share 73.2% · 50,035 runs"
+          "context": "9. Slippers of the Abyssrecipewin share 73.2% · 50,100 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/paladin_sword.png",
           "alt": "Paladin Sword",
           "title": "",
-          "context": "10. Paladin Swordrecipewin share 72.9% · 44,780 runs"
+          "context": "10. Paladin Swordrecipewin share 72.9% · 44,822 runs"
         },
         {
           "src": "https://statsdota.com/ads/1win/1win-320x100.jpg",
@@ -134,12 +134,12 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:08:00.590Z"
+      "fetchedAt": "2026-12-11T01:14:07.265Z"
     },
     "items": {
       "url": "https://statsdota.com/en/events/balagan-bezumiya/items",
       "title": "Midway of Madness items and relics: recipes and costs",
-      "text": "Home/Midway of Madness/ItemsMidway of Madness items and relics: recipes and costsMidway of Madness has special items, relics (called antiques in the English client), built from ordinary components and a recipe scroll. This page lists recipes, costs and stats of the 13 new items that show up in our data, from Ballista to Trident.Overview and heroesMeta and best heroesItems and recipesHow relics are builtA relic is built in the shop from components, and if the recipe has a scroll you buy it separately. The scroll cost and the total from base materials are shown for every item.Some relics are built through an intermediate item: Ballista needs Enchanted Quiver and Treads of Ermacor needs Vambrace. These recipes are written out under each card.Two items on the list are not relics but new regular items: Ristul's Devotion and Berserker's Sabatons. Players buy them in Midway of Madness very often, so they are here too.Recipes of all itemsBallistaTotal6,500=Enchanted Quiver+Dragon Lance+recipe scroll 1,800Enchanted Quiveris built fromBroadsword+Staff of Wizardry+recipe scroll 700(total 2,700)Details: recipe, abilities and stats →Spell PrismTotal5,400=Quickening Charm+Ultimate Orb+recipe scroll 600Quickening Charmis built fromPerseverance+recipe scroll 600(total 2,000)Details: recipe, abilities and stats →Treads of ErmacorTotal5,400=Power Treads+Vambrace+recipe scroll 2,000Vambraceis built from2× Bracer+recipe scroll 990or2× Null Talisman+recipe scroll 990or2× Wraith Band+recipe scroll 990(total 2,000)Details: recipe, abilities and stats →Timeless RelicTotal4,650=✦Fairy's Trinket+Mystic Staff+recipe scroll 1,000✦Fairy's Trinketis built fromFluffy Hat+Mantle of Intelligence+recipe scroll 460(total 850)Details: recipe, abilities and stats →Watcher's GazeTotal5,975=Desolator+Helm of Iron Will+recipe scroll 1,500Details: recipe, abilities and stats →Slippers of the AbyssTotal5,700shop price 5,800=Phase Boots+Mask of Madness+Talisman of Evasion+recipe scroll 1,150Details: recipe, abilities and stats →Paladin SwordTotal4,850shop price 4,950=Sange+Vampire Fangs+recipe scroll 1,000Vampire Fangsis built fromMorbid Mask+Voodoo Mask+recipe scroll 300(total 1,850)Details: recipe, abilities and stats →Wand of the BrineTotal5,400shop price 5,500=Mystic Staff+Kaya+recipe scroll 600Details: recipe, abilities and stats →Havoc HammerTotal5,300=Reaver+Chasm Stone+Mithril Hammer+no scrollDetails: recipe, abilities and stats →Giant's RingTotal5,700=Ring of Health+Reaver+Ogre Axe+recipe scroll 1,200Details: recipe, abilities and stats →TridentTotal7,000=Kaya+Sange+Yasha+recipe scroll 1,000orKaya and Sange+Yasha+recipe scroll 1,000orSange and Yasha+Kaya+recipe scroll 1,000orYasha and Kaya+Sange+recipe scroll 1,000Details: recipe, abilities and stats →Ristul's DevotionTotal3,800=Vladmir's Offering+Splintmail+Voodoo Mask+no scrollDetails: recipe, abilities and stats →Berserker's SabatonsTotal5,950=Phase Boots+Armlet of Mordiggian+recipe scroll 2,000Details: recipe, abilities and stats →Summary tableItemCostWhat it givesIn runsBallistaБаллиста6,500 gold+15 damage, +15 agility, +10 strength, +10 intelligence3.8%Spell Prism5,400 gold+15 all attributes, +20% cooldown reduction, +8 health regeneration, +4 mana regeneration6.0%Treads of Ermacor5,400 gold+70 movement speed, +30 attack speed, +12 all attributes, +30 chosen attribute6.7%Timeless Relic4,650 gold+225 health, +35 intelligence, +15% spell damage, +15% debuff duration3.1%Watcher's Gaze5,975 gold+80 damage, +8 armor, +8 health regeneration6.1%Slippers of the Abyss5,800 gold+65 movement speed, +50 damage (melee), +25 damage (ranged), +6 armor4.1%Paladin SwordМеч паладина4,950 gold+45 damage, +20 strength, +30% slow resistance, +15% health restoration amplification3.7%Wand of the Brine5,500 gold+50 intelligence, +10% spell damage, +20% mana regeneration amplificationno dataHavoc Hammer5,300 gold+35 damage, +35 strength, +60 spell area radius2.9%Giant's Ring5,700 gold+40 strength, +5 health regeneration4.5%TridentТрезубец7,000 gold+30 all attributes, +30 damage, +30% status resistance, +30% slow resistance2.3%Ristul's Devotion3,800 gold+8 armor, +1 mana regeneration9.6%Berserker's Sabatons5,950 gold+55 movement speed (melee), +45 movement speed (ranged), +40 damage, +30 attack speed9.4%Components and costs come from the game files (Dark Carnival mode and the base Dota 2 items). Share of players: how many players had the item in the inventory at the end of a run in our sample. Item usage data: a sample of 306,430 runs.RelatedMidway of Madness overview: heroes, rules, difficultiesMidway of Madness meta: best heroes and itemsFAQWhat are relics in Midway of Madness?▾Special items of the mode (antiques in the English client). They are built in the shop from ordinary components and a recipe scroll and give large stat bonuses and unique abilities.Which relic is the most expensive?▾Of the items on this page the most expensive is Trident at 7,000 gold. It is built from Kaya, Sange and Yasha and a 1,000 gold recipe scroll.What is Ballista built from?▾Ballista is built from Enchanted Quiver, Dragon Lance and a 1,800 gold recipe scroll. 6,500 gold in total.Where do the recipes come from?▾From the game files: Dark Carnival mode items and the base Dota 2 items. We checked them against the Midway of Madness recipe table.",
+      "text": "Home/Midway of Madness/ItemsMidway of Madness items and relics: recipes and costsMidway of Madness has special items, relics (called antiques in the English client), built from ordinary components and a recipe scroll. This page lists recipes, costs and stats of the 13 new items that show up in our data, from Ballista to Trident.Overview and heroesMeta and best heroesItems and recipesHow relics are builtA relic is built in the shop from components, and if the recipe has a scroll you buy it separately. The scroll cost and the total from base materials are shown for every item.Some relics are built through an intermediate item: Ballista needs Enchanted Quiver and Treads of Ermacor needs Vambrace. These recipes are written out under each card.Two items on the list are not relics but new regular items: Ristul's Devotion and Berserker's Sabatons. Players buy them in Midway of Madness very often, so they are here too.Recipes of all itemsBallistaTotal6,500=Enchanted Quiver+Dragon Lance+recipe scroll 1,800Enchanted Quiveris built fromBroadsword+Staff of Wizardry+recipe scroll 700(total 2,700)Details: recipe, abilities and stats →Spell PrismTotal5,400=Quickening Charm+Ultimate Orb+recipe scroll 600Quickening Charmis built fromPerseverance+recipe scroll 600(total 2,000)Details: recipe, abilities and stats →Treads of ErmacorTotal5,400=Power Treads+Vambrace+recipe scroll 2,000Vambraceis built from2× Bracer+recipe scroll 990or2× Null Talisman+recipe scroll 990or2× Wraith Band+recipe scroll 990(total 2,000)Details: recipe, abilities and stats →Timeless RelicTotal4,650=✦Fairy's Trinket+Mystic Staff+recipe scroll 1,000✦Fairy's Trinketis built fromFluffy Hat+Mantle of Intelligence+recipe scroll 460(total 850)Details: recipe, abilities and stats →Watcher's GazeTotal5,975=Desolator+Helm of Iron Will+recipe scroll 1,500Details: recipe, abilities and stats →Slippers of the AbyssTotal5,700shop price 5,800=Phase Boots+Mask of Madness+Talisman of Evasion+recipe scroll 1,150Details: recipe, abilities and stats →Paladin SwordTotal4,850shop price 4,950=Sange+Vampire Fangs+recipe scroll 1,000Vampire Fangsis built fromMorbid Mask+Voodoo Mask+recipe scroll 300(total 1,850)Details: recipe, abilities and stats →Wand of the BrineTotal5,400shop price 5,500=Mystic Staff+Kaya+recipe scroll 600Details: recipe, abilities and stats →Havoc HammerTotal5,300=Reaver+Chasm Stone+Mithril Hammer+no scrollDetails: recipe, abilities and stats →Giant's RingTotal5,700=Ring of Health+Reaver+Ogre Axe+recipe scroll 1,200Details: recipe, abilities and stats →TridentTotal7,000=Kaya+Sange+Yasha+recipe scroll 1,000orKaya and Sange+Yasha+recipe scroll 1,000orSange and Yasha+Kaya+recipe scroll 1,000orYasha and Kaya+Sange+recipe scroll 1,000Details: recipe, abilities and stats →Ristul's DevotionTotal3,800=Vladmir's Offering+Splintmail+Voodoo Mask+no scrollDetails: recipe, abilities and stats →Berserker's SabatonsTotal5,950=Phase Boots+Armlet of Mordiggian+recipe scroll 2,000Details: recipe, abilities and stats →Summary tableItemCostWhat it givesIn runsBallistaБаллиста6,500 gold+15 damage, +15 agility, +10 strength, +10 intelligence3.8%Spell Prism5,400 gold+15 all attributes, +20% cooldown reduction, +8 health regeneration, +4 mana regeneration6.0%Treads of Ermacor5,400 gold+70 movement speed, +30 attack speed, +12 all attributes, +30 chosen attribute6.7%Timeless Relic4,650 gold+225 health, +35 intelligence, +15% spell damage, +15% debuff duration3.1%Watcher's Gaze5,975 gold+80 damage, +8 armor, +8 health regeneration6.1%Slippers of the Abyss5,800 gold+65 movement speed, +50 damage (melee), +25 damage (ranged), +6 armor4.1%Paladin SwordМеч паладина4,950 gold+45 damage, +20 strength, +30% slow resistance, +15% health restoration amplification3.7%Wand of the Brine5,500 gold+50 intelligence, +10% spell damage, +20% mana regeneration amplificationno dataHavoc Hammer5,300 gold+35 damage, +35 strength, +60 spell area radius2.9%Giant's Ring5,700 gold+40 strength, +5 health regeneration4.5%TridentТрезубец7,000 gold+30 all attributes, +30 damage, +30% status resistance, +30% slow resistance2.3%Ristul's Devotion3,800 gold+8 armor, +1 mana regeneration9.6%Berserker's Sabatons5,950 gold+55 movement speed (melee), +45 movement speed (ranged), +40 damage, +30 attack speed9.4%Components and costs come from the game files (Dark Carnival mode and the base Dota 2 items). Share of players: how many players had the item in the inventory at the end of a run in our sample. Item usage data: a sample of 306,770 runs.RelatedMidway of Madness overview: heroes, rules, difficultiesMidway of Madness meta: best heroes and itemsFAQWhat are relics in Midway of Madness?▾Special items of the mode (antiques in the English client). They are built in the shop from ordinary components and a recipe scroll and give large stat bonuses and unique abilities.Which relic is the most expensive?▾Of the items on this page the most expensive is Trident at 7,000 gold. It is built from Kaya, Sange and Yasha and a 1,000 gold recipe scroll.What is Ballista built from?▾Ballista is built from Enchanted Quiver, Dragon Lance and a 1,800 gold recipe scroll. 6,500 gold in total.Where do the recipes come from?▾From the game files: Dark Carnival mode items and the base Dota 2 items. We checked them against the Midway of Madness recipe table.",
       "images": [
         {
           "src": "https://statsdota.com/dota/items/ballista.png",
@@ -454,7 +454,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:08:00.851Z"
+      "fetchedAt": "2026-12-11T01:14:07.493Z"
     },
     "souvenirs": {
       "url": "https://midwaymadness.org/souvenirs",
@@ -474,7 +474,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:08:01.174Z"
+      "fetchedAt": "2026-12-11T01:14:07.637Z"
     },
     "builds": {
       "url": "https://midwaymadness.org/builds",
@@ -1412,7 +1412,7 @@
           "context": "midwaymadnessDota 2 Midway of Madness guides · Unofficial fan siteAboutBuildsLeaderboardBuild PlannerStrange Exchange PlannerHow to PlayImport MatchMy publicationsPrivacyTermsSuggest a feature"
         }
       ],
-      "fetchedAt": "2026-12-11T01:08:01.449Z"
+      "fetchedAt": "2026-12-11T01:14:07.883Z"
     },
     "antiques": {
       "url": "https://midwaymadness.org/antiques",
@@ -1432,7 +1432,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:08:01.816Z"
+      "fetchedAt": "2026-12-11T01:14:07.961Z"
     },
     "bosses": {
       "url": "https://midwaymadness.org/bosses",
@@ -1542,7 +1542,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:08:01.949Z"
+      "fetchedAt": "2026-12-11T01:14:08.072Z"
     }
   },
   "note": "Community source snapshots. Images are linked from their original publishers. Verify patch-specific details in game."
