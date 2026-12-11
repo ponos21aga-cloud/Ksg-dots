@@ -1,15 +1,38 @@
-- name: Refresh guide sources
-    run: node scripts/sync-guide-data.mjs
+name: Sync POKROV DOTA guide data
 
-  - name: Build all hero profiles
-    run: node scripts/build-hero-profiles.mjs
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
 
-  - name: Commit refreshed guide data
-    run: |
-      git config user.name "github-actions[bot]"
-      git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-      git add data/guide-data.json data/hero-profiles.json
-      if ! git diff --cached --quiet; then
-        git commit -m "Refresh POKROV DOTA guide data and hero profiles"
-        git push
-      fi
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install HTML parser
+        run: npm install --no-save cheerio
+
+      - name: Refresh guide sources
+        run: node scripts/sync-guide-data.mjs
+
+      - name: Build all hero profiles
+        run: node scripts/build-hero-profiles.mjs
+
+      - name: Commit refreshed guide data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/guide-data.json data/hero-profiles.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh POKROV DOTA guide data and hero profiles"
+            git push
+          fi
