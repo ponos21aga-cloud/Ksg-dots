@@ -57,7 +57,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function heroCard(h){
   const image=h.slug?`<img class="hero-portrait" src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/${h.slug}.png" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'entry-icon',textContent:'♟'}))">`:`<div class="entry-icon">♟</div>`;
-  return `<article class="entry">${image}<div class="entry-body"><b>${esc(h.name)}</b><span class="tag">${h.tier==="free"?"Бесплатный":"100 шестерёнок"}</span><p>${esc(h.attr)} · ${esc(h.note)}</p></div></article>`;
+  return `<button class="entry hero-entry" type="button" data-hero="${esc(h.name)}" aria-label="Открыть профиль ${esc(h.name)}">${image}<span class="entry-body"><b>${esc(h.name)}</b><span class="tag">${h.tier==="free"?"Бесплатный":"100 шестерёнок"}</span><span class="hero-entry-meta">${esc(h.attr)} · ${esc(h.note)}</span></span><span class="hero-open">Открыть →</span></button>`;
 }
 function card(x,icon="✦",extra=""){return `<article class="entry"><div class="entry-icon">${icon}</div><div class="entry-body"><b>${esc(x.name)}</b>${extra?`<span class="tag">${esc(extra)}</span>`:""}<p>${esc(x.desc||"")}</p>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Открыть источник ↗</a>`:""}</div></article>`;}
 function renderHeroes(){
@@ -67,6 +67,61 @@ function renderHeroes(){
  $("#hero-count").textContent=`Показано ${rows.length} из ${DB.heroes.length}`;
  $("#heroes-list").innerHTML=rows.map(heroCard).join("")||'<p class="muted">Ничего не найдено.</p>';
 }
+function openHeroProfile(name){
+ const h=DB.heroes.find(x=>x.name===name); if(!h)return;
+ const slug=h.slug;
+ const portrait=slug?`https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/${slug}.png`:"";
+ const compendium="https://midwaymadness.org/hero";
+ const stats="https://statsdota.com/en/events/balagan-bezumiya";
+ const souvenirRows=DB.souvenirs.filter(s=>s.type.toLowerCase().includes(h.name.toLowerCase()));
+ const empty="Пока нет подтверждённых данных";
+ const stat=(label,value=empty)=>`<div class="hero-stat"><b>${esc(value)}</b><span>${esc(label)}</span></div>`;
+ $("#hero-profile-content").innerHTML=`
+  <div class="hero-dashboard">
+   <div class="hero-banner">
+    ${portrait?`<img class="hero-banner-art" src="${portrait}" alt="">`:""}
+    <div class="hero-banner-shade"></div>
+    <div class="hero-banner-title"><span>POKROV DOTA · ПРОФИЛЬ ГЕРОЯ</span><h2>${esc(h.name)}</h2><p>${esc(h.attr)} · ${h.tier==="free"?"Бесплатный герой":"Открывается за 100 шестерёнок"}</p></div>
+   </div>
+   <div class="hero-dashboard-stats">
+    ${stat("Винрейт")}${stat("Пикрейт")}${stat("Сила / рейтинг")}${stat("Количество забегов")}
+    <div class="rank-stats"><span>Herald–Archon <b>—</b></span><span>Legend–Ancient <b>—</b></span><span>Divine–Immortal <b>—</b></span></div>
+    <p class="data-note">Статистика по конкретному герою пока не загружена. Цифры не подменяются примерными значениями.</p>
+   </div>
+   <section class="hero-data-section">
+    <h3>⬡ РЕЛИКВИИ — ТОП-6 ПО ПОРЯДКУ</h3>
+    <div class="relic-strip">${Array.from({length:6},(_,i)=>`<div class="relic-slot"><b>${i+1}</b><span>—</span></div>`).join("")}</div>
+    <p class="data-note">Рейтинг реликвий появится после подключения подтверждённой статистики режима.</p>
+   </section>
+   <section class="hero-data-section">
+    <h3>♜ СУВЕНИРЫ — ЧТО БРАТЬ</h3>
+    <div class="tier-panel">
+     ${["S","A","B"].map(t=>`<div class="tier-row"><b class="tier-badge tier-${t.toLowerCase()}">${t}</b><div class="tier-items">${t==="S"&&souvenirRows.length?souvenirRows.map(s=>`<span class="tier-chip" title="${esc(s.name)}">${esc(s.name)}</span>`).join(""):`<span class="tier-empty">Данные не добавлены</span>`}</div></div>`).join("")}
+    </div>
+   </section>
+   <section class="hero-data-section">
+    <h3>▤ ПОПУЛЯРНЫЕ ПРЕДМЕТЫ</h3>
+    <div class="item-stat-list">${["Основные предметы","Ситуативные предметы","Стартовые предметы"].map(x=>`<div class="item-stat-row"><div class="item-stat-icon">◇</div><b>${x}</b><span>Нет статистики</span></div>`).join("")}</div>
+   </section>
+   <section class="hero-data-section">
+    <h3>♟ ЛУЧШИЕ НАПАРНИКИ</h3>
+    <div class="teammate-empty">Связки героев и их показатели пока не загружены.</div>
+   </section>
+   <section class="hero-data-section">
+    <h3>◉ КАК ИГРАТЬ</h3>
+    <div class="play-guide"><p>Советы по роли героя, выбору способностей и тактике в The Midway of Madness будут добавлены после проверки по актуальной версии режима.</p></div>
+   </section>
+   <div class="profile-links"><a href="${compendium}" target="_blank" rel="noopener noreferrer">Compendium: герои и сувениры ↗</a><a href="${stats}" target="_blank" rel="noopener noreferrer">StatsDota: статистика режима ↗</a></div>
+  </div>`;
+ $("#hero-profile").classList.remove("hidden");
+ $("#hero-profile").setAttribute("aria-hidden","false");
+ document.body.classList.add("profile-open");
+}
+function closeHeroProfile(){
+ $("#hero-profile").classList.add("hidden");
+ $("#hero-profile").setAttribute("aria-hidden","true");
+ document.body.classList.remove("profile-open");
+}
 function renderSouvenirs(){
  const q=$("#souvenir-search").value.toLocaleLowerCase("ru");
  const rows=DB.souvenirs.filter(x=>(x.name+" "+x.type+" "+x.desc).toLocaleLowerCase("ru").includes(q));
@@ -75,6 +130,7 @@ function renderSouvenirs(){
 function show(view){
  document.querySelectorAll(".view").forEach(el=>el.classList.toggle("hidden",el.id!==`view-${view}`));
  document.querySelectorAll(".tab").forEach(el=>el.classList.toggle("active",el.dataset.view===view));
+ closeHeroProfile();
  window.scrollTo({top:0,behavior:"smooth"});
 }
 document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>show(b.dataset.view)));
@@ -82,6 +138,10 @@ document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=
 $("#hero-search").addEventListener("input",renderHeroes);
 $("#souvenir-search").addEventListener("input",renderSouvenirs);
 $("#hero-filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;document.querySelectorAll("#hero-filters .filter").forEach(x=>x.classList.toggle("active",x===b));renderHeroes();});
+$("#heroes-list").addEventListener("click",e=>{const b=e.target.closest("[data-hero]");if(b)openHeroProfile(b.dataset.hero);});
+$("#hero-profile-close").addEventListener("click",closeHeroProfile);
+$("#hero-profile").addEventListener("click",e=>{if(e.target.id==="hero-profile")closeHeroProfile();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeHeroProfile();});
 renderHeroes();renderSouvenirs();
 $("#bosses-list").innerHTML=DB.bosses.map(x=>card(x,"☠",x.tag)).join("");
 $("#sources-list").innerHTML=DB.sources.map(x=>card(x,"↗",x.label)).join("");
@@ -93,7 +153,7 @@ async function loadOfficialNews(){
   const data=await response.json();
   const items=Array.isArray(data.items)?data.items:[];
   target.innerHTML=items.slice(0,8).map(x=>`<article class="entry"><div class="entry-icon">↗</div><div class="entry-body"><b>${esc(x.title)}</b><span class="tag">${x.publishedAt?new Date(x.publishedAt*1000).toLocaleDateString("ru-RU"):""}</span><p>${esc((x.contents||"").slice(0,360))}</p><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Открыть новость ↗</a></div></article>`).join("")||'<p class="muted">Пока нет новостей в локальном снимке.</p>';
-  $("#sync-label").textContent=data.checkedAt?"Новости проверены":"База v0.4.0";
+  $("#sync-label").textContent=data.checkedAt?"Новости проверены":"База v0.5.0";
  }catch(e){target.innerHTML='<p class="muted">Лента пока не загружена. Запусти GitHub Actions после публикации файлов.</p>';}
 }
 loadOfficialNews();

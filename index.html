@@ -13,7 +13,7 @@
 <header class="topbar">
   <div class="brand-mark">PD</div>
   <div class="brand-copy"><strong>POKROV DOTA</strong><span>DARK CARNIVAL · ACT II</span></div>
-  <div class="sync-pill"><i></i><span id="sync-label">База v0.4.0</span></div>
+  <div class="sync-pill"><i></i><span id="sync-label">База v0.5.0</span></div>
 </header>
 <main>
   <section class="hero">
@@ -30,65 +30,42 @@
     <button class="tab" data-view="bosses">Боссы</button>
     <button class="tab" data-view="sources">Источники</button>
   </nav>
-
   <section id="view-home" class="view">
     <div class="section-head"><div><small>БАЗА ЗНАНИЙ</small><h2>POKROV DOTA</h2></div><span class="live-dot">●</span></div>
-    <div class="stats">
-      <div><b>4</b><span>игрока в команде</span></div>
-      <div><b>v0.4.0</b><span>версия приложения</span></div>
-      <div><b>6 ч</b><span>интервал проверки новостей</span></div>
-    </div>
+    <div class="stats"><div><b>4</b><span>игрока в команде</span></div><div><b>v0.5.0</b><span>версия приложения</span></div><div><b>6 ч</b><span>интервал проверки новостей</span></div></div>
     <div class="tiles">
       <button class="tile" data-go="heroes"><span>♟</span><b>Герои</b><small>Портреты и роли</small></button>
       <button class="tile" data-go="builds"><span>⚒</span><b>Сборки</b><small>Статистика и планировщик</small></button>
       <button class="tile" data-go="souvenirs"><span>✦</span><b>Сувениры</b><small>Каталог и эффекты</small></button>
       <button class="tile" data-go="bosses"><span>☠</span><b>Боссы</b><small>Механики и тактики</small></button>
     </div>
-    <div class="notice"><b>Статус данных</b><p>Это справочник сообщества, не официальный продукт Valve. Патч-зависимые сведения нужно сверять с игрой. Автоматический сборщик в этой версии обновляет ленту новостей Dota 2, но пока не обновляет характеристики героев, сувениры или сборки.</p></div>
+    <div class="notice"><b>Статус данных</b><p>Это справочник сообщества, не официальный продукт Valve. Патч-зависимые сведения нужно сверять с игрой. Автоматический сборщик обновляет ленту новостей, но не характеристики героев, сувениры или сборки.</p></div>
     <div class="section-head"><div><small>ЖУРНАЛ</small><h2>Официальные новости Dota 2</h2></div></div>
     <div id="official-news" class="list"><p class="muted">Новости появятся после первого запуска GitHub Actions.</p></div>
   </section>
-
   <section id="view-heroes" class="view hidden">
     <div class="section-head"><div><small>РОСТЕР РЕЖИМА</small><h2>Герои</h2></div></div>
     <input class="search" id="hero-search" type="search" placeholder="Поиск героя…">
-    <div class="filters" id="hero-filters">
-      <button class="filter active" data-filter="all">Все</button><button class="filter" data-filter="free">Бесплатные</button><button class="filter" data-filter="unlock">Открываемые</button>
-    </div>
-    <div class="muted" id="hero-count"></div>
-    <div id="heroes-list" class="list"></div>
-    <p class="footnote">Ростер и стоимость открытия перенесены из стороннего справочника версии 7.42b и требуют повторной проверки после патчей. Портреты стандартных героев загружаются из CDN Dota 2.</p>
+    <div class="filters" id="hero-filters"><button class="filter active" data-filter="all">Все</button><button class="filter" data-filter="free">Бесплатные</button><button class="filter" data-filter="unlock">Открываемые</button></div>
+    <div class="muted" id="hero-count"></div><div id="heroes-list" class="list"></div>
+    <p class="footnote">Нажми на героя, чтобы открыть его профиль. Числовые показатели режима добавляются только при наличии подтверждённого источника.</p>
   </section>
-
   <section id="view-builds" class="view hidden">
     <div class="section-head"><div><small>МЕТА РЕЖИМА</small><h2>Сборки</h2></div></div>
     <div class="notice"><b>Важно</b><p>Сборки обычного матчмейкинга Dota 2 не равны сборкам для Midway of Madness. Ниже — внешние справочники и статистика; не все данные можно автоматически импортировать в POKROV DOTA.</p></div>
     <article class="entry"><div class="entry-icon">↗</div><div class="entry-body"><b>StatsDota — статистика забегов</b><p>Сборки героев и показатели побед по режиму, если данные доступны на стороне сервиса.</p><a href="https://statsdota.com/en/events/balagan-bezumiya" target="_blank" rel="noopener noreferrer">Открыть StatsDota ↗</a></div></article>
     <article class="entry"><div class="entry-icon">✦</div><div class="entry-body"><b>Midway of Madness Compendium</b><p>Сторонний каталог героев, сувениров, аугментов и предметов режима.</p><a href="https://midwaymadness.org/" target="_blank" rel="noopener noreferrer">Открыть Compendium ↗</a></div></article>
-    <div class="notice"><b>Как будем добавлять сборки</b><p>Для каждой сборки нужны герой, навыки, предметы, сувениры, состав команды, сложность и источник. Непроверенные варианты не будут помечаться как лучшие.</p></div>
   </section>
-
-  <section id="view-souvenirs" class="view hidden">
-    <div class="section-head"><div><small>КОЛЛЕКЦИЯ ЭФФЕКТОВ</small><h2>Сувениры</h2></div></div>
-    <input class="search" id="souvenir-search" type="search" placeholder="Поиск сувенира…">
-    <div id="souvenirs-list" class="list"></div>
-    <p class="footnote">Это начальная подборка, а не полный каталог. Описания и числовые эффекты необходимо сверять с текущей версией игры.</p>
-  </section>
-
-  <section id="view-bosses" class="view hidden">
-    <div class="section-head"><div><small>ФИНАЛЬНЫЕ ВСТРЕЧИ</small><h2>Боссы</h2></div></div>
-    <div id="bosses-list" class="list"></div>
-    <div class="notice"><b>Статус</b><p>Не подтверждённые фазы, названия и цифры урона не добавляются. Карточки будут расширяться после сверки с актуальными источниками.</p></div>
-  </section>
-
-  <section id="view-sources" class="view hidden">
-    <div class="section-head"><div><small>ПРОВЕРКА</small><h2>Источники и версия</h2></div></div>
-    <div id="sources-list" class="list"></div>
-    <div class="notice"><b>Автообновление каждые 6 часов</b><p>GitHub Actions получает публичные новости Dota 2 через Steam Web API. Автоматическая синхронизация игровых характеристик, сувениров и сборок пока не реализована.</p></div>
-    <button class="primary" id="check-update">Проверить версию приложения</button>
-    <div id="app-update-result" class="muted"></div>
-  </section>
+  <section id="view-souvenirs" class="view hidden"><div class="section-head"><div><small>КОЛЛЕКЦИЯ ЭФФЕКТОВ</small><h2>Сувениры</h2></div></div><input class="search" id="souvenir-search" type="search" placeholder="Поиск сувенира…"><div id="souvenirs-list" class="list"></div></section>
+  <section id="view-bosses" class="view hidden"><div class="section-head"><div><small>ФИНАЛЬНЫЕ ВСТРЕЧИ</small><h2>Боссы</h2></div></div><div id="bosses-list" class="list"></div></section>
+  <section id="view-sources" class="view hidden"><div class="section-head"><div><small>ПРОВЕРКА</small><h2>Источники и версия</h2></div></div><div id="sources-list" class="list"></div><button class="primary" id="check-update">Проверить версию приложения</button><div id="app-update-result" class="muted"></div></section>
 </main>
+<div id="hero-profile" class="hidden" aria-hidden="true">
+  <section class="profile-panel" role="dialog" aria-modal="true" aria-labelledby="profile-dialog-title">
+    <button id="hero-profile-close" class="profile-close" type="button" aria-label="Закрыть профиль">×</button>
+    <div id="hero-profile-content"></div>
+  </section>
+</div>
 <footer><span>POKROV DOTA</span><span>НЕОФИЦИАЛЬНЫЙ ФАН-ПРОЕКТ</span></footer>
 <script src="./app.js"></script>
 </body>
