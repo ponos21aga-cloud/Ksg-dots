@@ -41,18 +41,21 @@ function setSection(part, heading, html) {
   const section = sectionByText(part);
   if (!section) return;
 
+  const h = $("h3", section);
+  if (!h) return;
+
   section.dataset.refSection = part;
 
-  section.querySelectorAll(":scope > .ref-section-content")
-    .forEach(x => x.remove());
+  [...section.children].forEach(child => {
+    if (child !== h) child.remove();
+  });
 
   const wrap = document.createElement("div");
   wrap.className = "ref-section-content";
   wrap.innerHTML = html;
   section.append(wrap);
 
-  const h = $("h3",section);
-  if (h) h.textContent = heading;
+  h.textContent = heading;
 }
   function render(name) {
     const p = profileFor(name);
