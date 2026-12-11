@@ -1,0 +1,26 @@
+/* POKROV DOTA — compact personal builds */
+.pd-build-panel{margin-top:10px}
+.pd-build-head{display:flex;flex-direction:column;gap:4px;margin:0 0 9px}
+.pd-build-head span{font-size:10px;letter-spacing:.08em;color:#c9b8e8;font-weight:800}
+.pd-build-head small,.pd-build-note{font-size:11px;line-height:1.45;color:#a99bb9}
+.pd-build-items{display:grid;grid-template-columns:1fr;gap:7px}
+.pd-build-item{display:flex;align-items:center;gap:10px;min-width:0;padding:7px 9px;border:1px solid #49366c;border-radius:11px;background:linear-gradient(110deg,#281d3d,#191326)}
+.pd-build-item img,.pd-build-placeholder{width:42px;height:34px;flex:0 0 42px;object-fit:contain;border-radius:6px;background:#100d18}
+.pd-build-placeholder{display:grid;place-items:center;color:#e5ef55;font-size:20px}
+.pd-build-item div{min-width:0;flex:1}
+.pd-build-item b{display:block;color:#f4efff;font-size:13px;line-height:1.25}
+.pd-build-item small{display:block;color:#9688a9;font-size:10px;margin-top:2px}
+.pd-build-item em{font-style:normal;color:#e5ef55;font-size:11px;font-weight:800}
+.pd-build-note{margin:9px 0}
+.pd-build-source{display:inline-block;color:#d8c6ff;font-size:11px;text-decoration:none;margin:3px 12px 3px 0}
+.pd-build-empty{padding:12px;border:1px solid #49366c;border-radius:12px;background:#1a1428}
+.pd-build-empty b{font-size:13px;color:#f4efff}
+.pd-build-empty p{font-size:11px;line-height:1.45;color:#b8accb}
+.pd-build-empty a{font-size:11px;color:#d8c6ff}
+.pd-build-directory{margin-top:18px;padding:14px;border:1px solid #49366c;border-radius:15px;background:#1a1428}
+.pd-build-directory h3{margin:0 0 6px;font-size:14px;color:#e2d2ff}
+.pd-build-directory p{font-size:11px;color:#b8accb}
+.pd-build-directory-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.pd-build-directory-grid button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:9px;border:1px solid #49366c;border-radius:9px;background:#251b37;color:#f4efff;font-size:12px}
+.pd-build-directory-grid button span{font-size:10px;color:#c7b1ee}
+@media(min-width:620px){.pd-build-items{grid-template-columns:1fr 1fr}.pd-build-directory-grid{grid-template-columns:repeat(3,1fr)}}
