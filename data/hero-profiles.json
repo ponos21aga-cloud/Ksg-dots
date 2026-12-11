@@ -1,7 +1,7 @@
 {
   "source": "StatsDota",
   "sourceUrl": "https://statsdota.com/en/events/balagan-bezumiya",
-  "checkedAt": "2026-12-11T05:10:11.248Z",
+  "checkedAt": "2026-12-11T06:49:11.620Z",
   "heroes": {
     "Bex & Bogg": {
       "name": "Bex & Bogg",
@@ -17,9 +17,9 @@
       "name": "Crystal Maiden",
       "stats": {
         "runShare": 16.9,
-        "runs": 52851,
-        "runsLabel": "52,851",
-        "winRate": 48.8,
+        "runs": 53301,
+        "runsLabel": "53,301",
+        "winRate": 48.6,
         "ci": 0.4,
         "avgLevel": 22.2,
         "deaths": 7.8
@@ -34,17 +34,17 @@
     "Dark Seer": {
       "name": "Dark Seer",
       "stats": {
-        "runShare": 18.8,
-        "runs": 58778,
-        "runsLabel": "58,778",
-        "winRate": 53.7,
+        "runShare": 18.7,
+        "runs": 59183,
+        "runsLabel": "59,183",
+        "winRate": 53.6,
         "ci": 0.4,
         "avgLevel": 23,
-        "deaths": 7.5
+        "deaths": 7.6
       },
       "meta": {
-        "teamWinShare": 53.6,
-        "runs": 58948
+        "teamWinShare": 53.5,
+        "runs": 59339
       },
       "items": [
         "Aghanim's Scepter",
@@ -57,10 +57,10 @@
     "Gyrocopter": {
       "name": "Gyrocopter",
       "stats": {
-        "runShare": 37.6,
-        "runs": 117298,
-        "runsLabel": "117,298",
-        "winRate": 52.1,
+        "runShare": 37.5,
+        "runs": 118521,
+        "runsLabel": "118,521",
+        "winRate": 51.9,
         "ci": 0.3,
         "avgLevel": 22.4,
         "deaths": 8.2
@@ -76,16 +76,16 @@
       "name": "Hoodwink",
       "stats": {
         "runShare": 22.3,
-        "runs": 69765,
-        "runsLabel": "69,765",
-        "winRate": 54.8,
+        "runs": 70448,
+        "runsLabel": "70,448",
+        "winRate": 54.6,
         "ci": 0.4,
         "avgLevel": 22.5,
         "deaths": 6.5
       },
       "meta": {
-        "teamWinShare": 54.7,
-        "runs": 70078
+        "teamWinShare": 54.5,
+        "runs": 70693
       },
       "items": [
         "Mjollnir",
@@ -98,17 +98,17 @@
     "Kunkka": {
       "name": "Kunkka",
       "stats": {
-        "runShare": 29.5,
-        "runs": 91996,
-        "runsLabel": "91,996",
-        "winRate": 52.5,
+        "runShare": 29.4,
+        "runs": 92853,
+        "runsLabel": "92,853",
+        "winRate": 52.3,
         "ci": 0.3,
         "avgLevel": 22.7,
         "deaths": 7.5
       },
       "meta": {
-        "teamWinShare": 52.4,
-        "runs": 92390
+        "teamWinShare": 52.2,
+        "runs": 93168
       },
       "items": [
         "Aghanim's Scepter",
@@ -122,16 +122,16 @@
       "name": "Legion Commander",
       "stats": {
         "runShare": 32.7,
-        "runs": 101995,
-        "runsLabel": "101,995",
-        "winRate": 57,
+        "runs": 103210,
+        "runsLabel": "103,210",
+        "winRate": 56.8,
         "ci": 0.3,
         "avgLevel": 22.9,
         "deaths": 8
       },
       "meta": {
-        "teamWinShare": 56.9,
-        "runs": 102558
+        "teamWinShare": 56.7,
+        "runs": 103613
       },
       "items": [
         "Assault Cuirass",
@@ -144,12 +144,12 @@
     "Lina": {
       "name": "Lina",
       "stats": {
-        "runShare": 35,
-        "runs": 109137,
-        "runsLabel": "109,137",
-        "winRate": 51.9,
+        "runShare": 34.8,
+        "runs": 110106,
+        "runsLabel": "110,106",
+        "winRate": 51.8,
         "ci": 0.3,
-        "avgLevel": 22.4,
+        "avgLevel": 22.3,
         "deaths": 7.5
       },
       "meta": {
@@ -163,16 +163,16 @@
       "name": "Timbersaw",
       "stats": {
         "runShare": 21.3,
-        "runs": 66623,
-        "runsLabel": "66,623",
-        "winRate": 53.8,
+        "runs": 67200,
+        "runsLabel": "67,200",
+        "winRate": 53.6,
         "ci": 0.4,
         "avgLevel": 22.9,
         "deaths": 7.2
       },
       "meta": {
-        "teamWinShare": 53.7,
-        "runs": 66861
+        "teamWinShare": 53.6,
+        "runs": 67408
       },
       "items": [
         "Kaya and Sange",
@@ -186,9 +186,9 @@
       "name": "Axe",
       "stats": {
         "runShare": 23.8,
-        "runs": 74441,
-        "runsLabel": "74,441",
-        "winRate": 50.2,
+        "runs": 75258,
+        "runsLabel": "75,258",
+        "winRate": 50,
         "ci": 0.4,
         "avgLevel": 22.6,
         "deaths": 8
@@ -203,10 +203,10 @@
     "Kez": {
       "name": "Kez",
       "stats": {
-        "runShare": 5.7,
-        "runs": 17651,
-        "runsLabel": "17,651",
-        "winRate": 49,
+        "runShare": 5.6,
+        "runs": 17800,
+        "runsLabel": "17,800",
+        "winRate": 48.9,
         "ci": 0.7,
         "avgLevel": 21.7,
         "deaths": 8
@@ -222,16 +222,16 @@
       "name": "Largo",
       "stats": {
         "runShare": 7.7,
-        "runs": 23981,
-        "runsLabel": "23,981",
-        "winRate": 59.2,
+        "runs": 24177,
+        "runsLabel": "24,177",
+        "winRate": 59,
         "ci": 0.6,
         "avgLevel": 22.8,
         "deaths": 5.4
       },
       "meta": {
-        "teamWinShare": 59.1,
-        "runs": 24072
+        "teamWinShare": 58.9,
+        "runs": 24258
       },
       "items": [
         "Aghanim's Scepter",
@@ -245,16 +245,16 @@
       "name": "Marci",
       "stats": {
         "runShare": 5.3,
-        "runs": 16498,
-        "runsLabel": "16,498",
-        "winRate": 56.5,
+        "runs": 16645,
+        "runsLabel": "16,645",
+        "winRate": 56.3,
         "ci": 0.8,
         "avgLevel": 22.6,
         "deaths": 7.1
       },
       "meta": {
-        "teamWinShare": 56.4,
-        "runs": 16570
+        "teamWinShare": 56.3,
+        "runs": 16698
       },
       "items": [
         "Aghanim's Scepter",
@@ -267,17 +267,17 @@
     "Mirana": {
       "name": "Mirana",
       "stats": {
-        "runShare": 6,
-        "runs": 18622,
-        "runsLabel": "18,622",
-        "winRate": 55.4,
+        "runShare": 5.9,
+        "runs": 18778,
+        "runsLabel": "18,778",
+        "winRate": 55.2,
         "ci": 0.7,
-        "avgLevel": 22.1,
+        "avgLevel": 22,
         "deaths": 6.6
       },
       "meta": {
-        "teamWinShare": 55.3,
-        "runs": 18691
+        "teamWinShare": 55.1,
+        "runs": 18828
       },
       "items": [
         "Aghanim's Scepter",
@@ -290,17 +290,17 @@
     "Muerta": {
       "name": "Muerta",
       "stats": {
-        "runShare": 19,
-        "runs": 59210,
-        "runsLabel": "59,210",
-        "winRate": 52.8,
+        "runShare": 18.9,
+        "runs": 59771,
+        "runsLabel": "59,771",
+        "winRate": 52.5,
         "ci": 0.4,
         "avgLevel": 21.3,
         "deaths": 7.3
       },
       "meta": {
-        "teamWinShare": 52.7,
-        "runs": 59445
+        "teamWinShare": 52.5,
+        "runs": 59984
       },
       "items": [
         "Mjollnir",
@@ -314,9 +314,9 @@
       "name": "Snapfire",
       "stats": {
         "runShare": 8,
-        "runs": 25027,
-        "runsLabel": "25,027",
-        "winRate": 52.6,
+        "runs": 25263,
+        "runsLabel": "25,263",
+        "winRate": 52.4,
         "ci": 0.6,
         "avgLevel": 22.3,
         "deaths": 7
@@ -331,10 +331,10 @@
     "Sniper": {
       "name": "Sniper",
       "stats": {
-        "runShare": 47.5,
-        "runs": 148143,
-        "runsLabel": "148,143",
-        "winRate": 52.1,
+        "runShare": 47.4,
+        "runs": 149796,
+        "runsLabel": "149,796",
+        "winRate": 51.9,
         "ci": 0.3,
         "avgLevel": 22.3,
         "deaths": 7.6
@@ -350,9 +350,9 @@
       "name": "Techies",
       "stats": {
         "runShare": 4.6,
-        "runs": 14455,
-        "runsLabel": "14,455",
-        "winRate": 49.8,
+        "runs": 14543,
+        "runsLabel": "14,543",
+        "winRate": 49.7,
         "ci": 0.8,
         "avgLevel": 21.9,
         "deaths": 7.4
@@ -367,10 +367,10 @@
     "Troll Warlord": {
       "name": "Troll Warlord",
       "stats": {
-        "runShare": 16,
-        "runs": 50092,
-        "runsLabel": "50,092",
-        "winRate": 49.7,
+        "runShare": 16.2,
+        "runs": 51127,
+        "runsLabel": "51,127",
+        "winRate": 49.3,
         "ci": 0.4,
         "avgLevel": 22,
         "deaths": 8.5
@@ -386,16 +386,16 @@
       "name": "Venomancer",
       "stats": {
         "runShare": 13.8,
-        "runs": 43144,
-        "runsLabel": "43,144",
-        "winRate": 54.7,
+        "runs": 43562,
+        "runsLabel": "43,562",
+        "winRate": 54.5,
         "ci": 0.5,
         "avgLevel": 22.5,
         "deaths": 7
       },
       "meta": {
-        "teamWinShare": 54.6,
-        "runs": 43347
+        "teamWinShare": 54.4,
+        "runs": 43717
       },
       "items": [
         "Aghanim's Scepter",
@@ -409,9 +409,9 @@
       "name": "Void Spirit",
       "stats": {
         "runShare": 9,
-        "runs": 28055,
-        "runsLabel": "28,055",
-        "winRate": 50.4,
+        "runs": 28374,
+        "runsLabel": "28,374",
+        "winRate": 50.1,
         "ci": 0.6,
         "avgLevel": 22.3,
         "deaths": 6.8
@@ -427,9 +427,9 @@
       "name": "Arc Warden",
       "stats": {
         "runShare": 0.9,
-        "runs": 2718,
-        "runsLabel": "2,718",
-        "winRate": 28.5,
+        "runs": 2865,
+        "runsLabel": "2,865",
+        "winRate": 28.6,
         "ci": 1.7,
         "avgLevel": 19.8,
         "deaths": 7.6
@@ -444,11 +444,11 @@
     "Dawnbreaker": {
       "name": "Dawnbreaker",
       "stats": {
-        "runShare": 1.1,
-        "runs": 3565,
-        "runsLabel": "3,565",
-        "winRate": 27.9,
-        "ci": 1.5,
+        "runShare": 1.2,
+        "runs": 3807,
+        "runsLabel": "3,807",
+        "winRate": 28.2,
+        "ci": 1.4,
         "avgLevel": 20.2,
         "deaths": 8
       },
@@ -463,11 +463,11 @@
       "name": "Dazzle",
       "stats": {
         "runShare": 0.9,
-        "runs": 2720,
-        "runsLabel": "2,720",
-        "winRate": 31.2,
+        "runs": 2878,
+        "runsLabel": "2,878",
+        "winRate": 30.7,
         "ci": 1.7,
-        "avgLevel": 19.7,
+        "avgLevel": 19.6,
         "deaths": 6.6
       },
       "meta": {
@@ -480,11 +480,11 @@
     "Invoker": {
       "name": "Invoker",
       "stats": {
-        "runShare": 2,
-        "runs": 6223,
-        "runsLabel": "6,223",
+        "runShare": 2.1,
+        "runs": 6507,
+        "runsLabel": "6,507",
         "winRate": 24.7,
-        "ci": 1.1,
+        "ci": 1,
         "avgLevel": 18.9,
         "deaths": 7
       },
@@ -499,11 +499,11 @@
       "name": "Keeper of the Light",
       "stats": {
         "runShare": 0.7,
-        "runs": 2066,
-        "runsLabel": "2,066",
-        "winRate": 30.9,
-        "ci": 2,
-        "avgLevel": 20.5,
+        "runs": 2176,
+        "runsLabel": "2,176",
+        "winRate": 30.5,
+        "ci": 1.9,
+        "avgLevel": 20.4,
         "deaths": 6.5
       },
       "meta": {
@@ -516,11 +516,11 @@
     "Mars": {
       "name": "Mars",
       "stats": {
-        "runShare": 1.6,
-        "runs": 5139,
-        "runsLabel": "5,139",
-        "winRate": 33.1,
-        "ci": 1.3,
+        "runShare": 1.8,
+        "runs": 5610,
+        "runsLabel": "5,610",
+        "winRate": 32.8,
+        "ci": 1.2,
         "avgLevel": 21.3,
         "deaths": 6.7
       },
@@ -535,9 +535,9 @@
       "name": "Oracle",
       "stats": {
         "runShare": 0.4,
-        "runs": 1315,
-        "runsLabel": "1,315",
-        "winRate": 32.3,
+        "runs": 1387,
+        "runsLabel": "1,387",
+        "winRate": 32,
         "ci": 2.5,
         "avgLevel": 19.4,
         "deaths": 6.7
@@ -553,11 +553,11 @@
       "name": "Spirit Breaker",
       "stats": {
         "runShare": 1.6,
-        "runs": 4846,
-        "runsLabel": "4,846",
-        "winRate": 21.3,
-        "ci": 1.2,
-        "avgLevel": 19.4,
+        "runs": 5146,
+        "runsLabel": "5,146",
+        "winRate": 21.2,
+        "ci": 1.1,
+        "avgLevel": 19.3,
         "deaths": 7.3
       },
       "meta": {
@@ -571,12 +571,12 @@
       "name": "Ursa",
       "stats": {
         "runShare": 1.9,
-        "runs": 5794,
-        "runsLabel": "5,794",
-        "winRate": 23.5,
+        "runs": 6061,
+        "runsLabel": "6,061",
+        "winRate": 23.6,
         "ci": 1.1,
         "avgLevel": 18.8,
-        "deaths": 8.2
+        "deaths": 8.3
       },
       "meta": {
         "teamWinShare": null,
@@ -588,10 +588,10 @@
     "Windranger": {
       "name": "Windranger",
       "stats": {
-        "runShare": 2.6,
-        "runs": 8020,
-        "runsLabel": "8,020",
-        "winRate": 34.3,
+        "runShare": 2.7,
+        "runs": 8534,
+        "runsLabel": "8,534",
+        "winRate": 34.1,
         "ci": 1,
         "avgLevel": 20.8,
         "deaths": 6.6
@@ -606,6 +606,6 @@
   },
   "heroCount": 31,
   "availableCount": 30,
-  "globalItems": "Home/Midway of Madness/ItemsMidway of Madness items and relics: recipes and costsMidway of Madness has special items, relics (called antiques in the English client), built from ordinary components and a recipe scroll. This page lists recipes, costs and stats of the 13 new items that show up in our data, from Ballista to Trident.Overview and heroesMeta and best heroesItems and recipesHow relics are builtA relic is built in the shop from components, and if the recipe has a scroll you buy it separately. The scroll cost and the total from base materials are shown for every item.Some relics are built through an intermediate item: Ballista needs Enchanted Quiver and Treads of Ermacor needs Vambrace. These recipes are written out under each card.Two items on the list are not relics but new regular items: Ristul's Devotion and Berserker's Sabatons. Players buy them in Midway of Madness very often, so they are here too.Recipes of all itemsBallistaTotal6,500=Enchanted Quiver+Dragon Lance+recipe scroll 1,800Enchanted Quiveris built fromBroadsword+Staff of Wizardry+recipe scroll 700(total 2,700)Details: recipe, abilities and stats →Spell PrismTotal5,400=Quickening Charm+Ultimate Orb+recipe scroll 600Quickening Charmis built fromPerseverance+recipe scroll 600(total 2,000)Details: recipe, abilities and stats →Treads of ErmacorTotal5,400=Power Treads+Vambrace+recipe scroll 2,000Vambraceis built from2× Bracer+recipe scroll 990or2× Null Talisman+recipe scroll 990or2× Wraith Band+recipe scroll 990(total 2,000)Details: recipe, abilities and stats →Timeless RelicTotal4,650=✦Fairy's Trinket+Mystic Staff+recipe scroll 1,000✦Fairy's Trinketis built fromFluffy Hat+Mantle of Intelligence+recipe scroll 460(total 850)Details: recipe, abilities and stats →Watcher's GazeTotal5,975=Desolator+Helm of Iron Will+recipe scroll 1,500Details: recipe, abilities and stats →Slippers of the AbyssTotal5,700shop price 5,800=Phase Boots+Mask of Madness+Talisman of Evasion+recipe scroll 1,150Details: recipe, abilities and stats →Paladin SwordTotal4,850shop price 4,950=Sange+Vampire Fangs+recipe scroll 1,000Vampire Fangsis built fromMorbid Mask+Voodoo Mask+recipe scroll 300(total 1,850)Details: recipe, abilities and stats →Wand of the BrineTotal5,400shop price 5,500=Mystic Staff+Kaya+recipe scroll 600Details: recipe, abilities and stats →Havoc HammerTotal5,300=Reaver+Chasm Stone+Mithril Hammer+no scrollDetails: recipe, abilities and stats →Giant's RingTotal5,700=Ring of Health+Reaver+Ogre Axe+recipe scroll 1,200Details: recipe, abilities and stats →TridentTotal7,000=Kaya+Sange+Yasha+recipe scroll 1,000orKaya and Sange+Yasha+recipe scroll 1,000orSange and Yasha+Kaya+recipe scroll 1,000orYasha and Kaya+Sange+recipe scroll 1,000Details: recipe, abilities and stats →Ristul's DevotionTotal3,800=Vladmir's Offering+Splintmail+Voodoo Mask+no scrollDetails: recipe, abilities and stats →Berserker's SabatonsTotal5,950=Phase Boots+Armlet of Mordiggian+recipe scroll 2,000Details: recipe, abilities and stats →Summary tableItemCostWhat it givesIn runsBallistaБаллиста6,500 gold+15 damage, +15 agility, +10 strength, +10 intelligence3.8%Spell Prism5,400 gold+15 all attributes, +20% cooldown reduction, +8 health regeneration, +4 mana regeneration6.0%Treads of Ermacor5,400 gold+70 movement speed, +30 attack speed, +12 all attributes, +30 chosen attribute6.8%Timeless Relic4,650 gold+225 health, +35 intelligence, +15% spell damage, +15% debuff duration3.1%Watcher's Gaze5,975 gold+80 damage, +8 armor, +8 health regeneration6.1%Slippers of the Abyss5,800 gold+65 movement speed, +50 damage (melee), +25 damage (ranged), +6 armor4.1%Paladin SwordМеч паладина4,950 gold+45 damage, +20 strength, +30% slow resistance, +15% health restoration amplification3.6%Wand of the Brine5,500 gold+50 intelligence, +10% spell damage, +20% mana regeneration amplificationno dataHavoc Hammer5,300 gold+35 damage, +35 strength, +60 spell area radius2.9%Giant's Ring5,700 gold+40 strength, +5 health regeneration4.5%TridentТрезубец7,000 gold+30 all attributes, +30 damage, +30% status resistance, +30% slow resistance2.3%Ristul's Devotion3,800 gold+8 armor, +1 mana regeneration9.6%Berserker's Sabatons5,950 gold+55 movement speed (melee), +45 movement speed (ranged), +40 damage, +30 attack speed9.4%Components and costs come from the game files (Dark Carnival mode and the base Dota 2 items). Share of players: how many players had the item in the inventory at the end of a run in our sample. Item usage data: a sample of 313,918 runs.RelatedMidway of Madness overview: heroes, rules, difficultiesMidway of Madness meta: best heroes and itemsFAQWhat are relics in Midway of Madness?▾Special items of the mode (antiques in the English client). They are built in the shop from ordinary components and a recipe scroll and give large stat bonuses and unique abilities.Which relic is the most expensive?▾Of the items on this page the most expensive is Trident at 7,000 gold. It is built from Kaya, Sange and Yasha and a 1,000 gold recipe scroll.What is Ballista built from?▾Ballista is built from Enchanted Quiver, Dragon Lance and a 1,800 gold recipe scroll. 6,500 gold in total.Where do the recipes come from?▾From the game files: Dark Carnival mode items and the base Dota 2 items. We checked them against the Midway of Madness recipe table.",
+  "globalItems": "Home/Midway of Madness/ItemsMidway of Madness items and relics: recipes and costsMidway of Madness has special items, relics (called antiques in the English client), built from ordinary components and a recipe scroll. This page lists recipes, costs and stats of the 13 new items that show up in our data, from Ballista to Trident.Overview and heroesMeta and best heroesItems and recipesHow relics are builtA relic is built in the shop from components, and if the recipe has a scroll you buy it separately. The scroll cost and the total from base materials are shown for every item.Some relics are built through an intermediate item: Ballista needs Enchanted Quiver and Treads of Ermacor needs Vambrace. These recipes are written out under each card.Two items on the list are not relics but new regular items: Ristul's Devotion and Berserker's Sabatons. Players buy them in Midway of Madness very often, so they are here too.Recipes of all itemsBallistaTotal6,500=Enchanted Quiver+Dragon Lance+recipe scroll 1,800Enchanted Quiveris built fromBroadsword+Staff of Wizardry+recipe scroll 700(total 2,700)Details: recipe, abilities and stats →Spell PrismTotal5,400=Quickening Charm+Ultimate Orb+recipe scroll 600Quickening Charmis built fromPerseverance+recipe scroll 600(total 2,000)Details: recipe, abilities and stats →Treads of ErmacorTotal5,400=Power Treads+Vambrace+recipe scroll 2,000Vambraceis built from2× Bracer+recipe scroll 990or2× Null Talisman+recipe scroll 990or2× Wraith Band+recipe scroll 990(total 2,000)Details: recipe, abilities and stats →Timeless RelicTotal4,650=✦Fairy's Trinket+Mystic Staff+recipe scroll 1,000✦Fairy's Trinketis built fromFluffy Hat+Mantle of Intelligence+recipe scroll 460(total 850)Details: recipe, abilities and stats →Watcher's GazeTotal5,975=Desolator+Helm of Iron Will+recipe scroll 1,500Details: recipe, abilities and stats →Slippers of the AbyssTotal5,700shop price 5,800=Phase Boots+Mask of Madness+Talisman of Evasion+recipe scroll 1,150Details: recipe, abilities and stats →Paladin SwordTotal4,850shop price 4,950=Sange+Vampire Fangs+recipe scroll 1,000Vampire Fangsis built fromMorbid Mask+Voodoo Mask+recipe scroll 300(total 1,850)Details: recipe, abilities and stats →Wand of the BrineTotal5,400shop price 5,500=Mystic Staff+Kaya+recipe scroll 600Details: recipe, abilities and stats →Havoc HammerTotal5,300=Reaver+Chasm Stone+Mithril Hammer+no scrollDetails: recipe, abilities and stats →Giant's RingTotal5,700=Ring of Health+Reaver+Ogre Axe+recipe scroll 1,200Details: recipe, abilities and stats →TridentTotal7,000=Kaya+Sange+Yasha+recipe scroll 1,000orKaya and Sange+Yasha+recipe scroll 1,000orSange and Yasha+Kaya+recipe scroll 1,000orYasha and Kaya+Sange+recipe scroll 1,000Details: recipe, abilities and stats →Ristul's DevotionTotal3,800=Vladmir's Offering+Splintmail+Voodoo Mask+no scrollDetails: recipe, abilities and stats →Berserker's SabatonsTotal5,950=Phase Boots+Armlet of Mordiggian+recipe scroll 2,000Details: recipe, abilities and stats →Summary tableItemCostWhat it givesIn runsBallistaБаллиста6,500 gold+15 damage, +15 agility, +10 strength, +10 intelligence3.8%Spell Prism5,400 gold+15 all attributes, +20% cooldown reduction, +8 health regeneration, +4 mana regeneration6.0%Treads of Ermacor5,400 gold+70 movement speed, +30 attack speed, +12 all attributes, +30 chosen attribute6.8%Timeless Relic4,650 gold+225 health, +35 intelligence, +15% spell damage, +15% debuff duration3.1%Watcher's Gaze5,975 gold+80 damage, +8 armor, +8 health regeneration6.1%Slippers of the Abyss5,800 gold+65 movement speed, +50 damage (melee), +25 damage (ranged), +6 armor4.1%Paladin SwordМеч паладина4,950 gold+45 damage, +20 strength, +30% slow resistance, +15% health restoration amplification3.6%Wand of the Brine5,500 gold+50 intelligence, +10% spell damage, +20% mana regeneration amplificationno dataHavoc Hammer5,300 gold+35 damage, +35 strength, +60 spell area radius2.9%Giant's Ring5,700 gold+40 strength, +5 health regeneration4.5%TridentТрезубец7,000 gold+30 all attributes, +30 damage, +30% status resistance, +30% slow resistance2.3%Ristul's Devotion3,800 gold+8 armor, +1 mana regeneration9.6%Berserker's Sabatons5,950 gold+55 movement speed (melee), +45 movement speed (ranged), +40 damage, +30 attack speed9.3%Components and costs come from the game files (Dark Carnival mode and the base Dota 2 items). Share of players: how many players had the item in the inventory at the end of a run in our sample. Item usage data: a sample of 317,414 runs.RelatedMidway of Madness overview: heroes, rules, difficultiesMidway of Madness meta: best heroes and itemsFAQWhat are relics in Midway of Madness?▾Special items of the mode (antiques in the English client). They are built in the shop from ordinary components and a recipe scroll and give large stat bonuses and unique abilities.Which relic is the most expensive?▾Of the items on this page the most expensive is Trident at 7,000 gold. It is built from Kaya, Sange and Yasha and a 1,000 gold recipe scroll.What is Ballista built from?▾Ballista is built from Enchanted Quiver, Dragon Lance and a 1,800 gold recipe scroll. 6,500 gold in total.Where do the recipes come from?▾From the game files: Dark Carnival mode items and the base Dota 2 items. We checked them against the Midway of Madness recipe table.",
   "note": "Only source-published fields are populated. Missing data is not inferred."
 }
