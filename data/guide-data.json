@@ -1,131 +1,131 @@
 {
   "source": "StatsDota + Midway of Madness Compendium",
-  "checkedAt": "2026-12-11T01:31:24.878Z",
+  "checkedAt": "2026-12-11T03:20:47.147Z",
   "pages": {
     "meta": {
       "url": "https://statsdota.com/en/events/balagan-bezumiya/meta",
       "title": "Midway of Madness meta: best heroes and items",
-      "text": "Home/Midway of Madness/MetaMidway of Madness meta: best heroes and itemsWho is strongest in the Dark Carnival co-op mode, what winners build and who to start with. Everything is counted from real runs in the Steam Web API, nothing is made up.Overview and heroesMeta and best heroesItems and recipesIn shortBest heroes by team win share: Largo (59.5%), Legion Commander (57.4%) and Marci (56.7%).A new player can start with the heroes that are unlocked from the beginning: Legion Commander, Hoodwink and Timbersaw.Items teams win with most often: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze.Best heroes in Midway of MadnessRanked by the lower bound of the 95% interval of the team win share: the more runs and the higher the share, the higher the hero. Heroes with a small sample are left out.1.LargoTopwin share 59.5% · 23,738 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →2.Legion CommanderTopUnlocked from startwin share 57.4% · 100,455 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →3.MarciTopwin share 56.7% · 16,319 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →4.MiranaStrongwin share 55.8% · 18,413 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →5.HoodwinkStrongUnlocked from startwin share 55.2% · 68,924 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →6.VenomancerStrongwin share 55.0% · 42,652 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →7.TimbersawUnlocked from startwin share 54.0% · 65,792 runsItems: Kaya and Sange, Aghanim's Scepter, Shiva's Guard, Guardian GreavesGuide: skills and items →8.Dark SeerUnlocked from startwin share 53.9% · 58,267 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →9.Muertawin share 53.2% · 58,411 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →10.KunkkaUnlocked from startwin share 52.8% · 90,870 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →Best items and relicsItems by team win share, adjusted for sample size. Consumables and scrolls are not counted. Names with a recipe link to the item page.1. Ballistarecipewin share 79.5% · 46,612 runs2. Parasmawin share 79.0% · 32,925 runs3. Timeless Relicrecipewin share 78.0% · 38,112 runs4. Spell Prismrecipewin share 77.4% · 73,178 runs5. Watcher's Gazerecipewin share 75.4% · 75,071 runs6. Tridentrecipewin share 74.7% · 27,800 runs7. Treads of Ermacorrecipewin share 74.6% · 82,569 runs8. Wand Of The Brinewin share 73.4% · 29,672 runs9. Slippers of the Abyssrecipewin share 73.2% · 50,168 runs10. Paladin Swordrecipewin share 72.9% · 44,875 runsWhat to buy firstIn short and mid-length runs players most often end with: Boots of Speed, Power Treads, Phase Boots, Morbid Mask, Gloves of Haste and Crystalys. The Steam API does not give the buying order; these are the most common items at the end of a run.How to read the numbersA high win share for a late item does not mean the item causes the win: expensive items are built in long runs, and wins only happen in long runs. The API does not show difficulty, souvenirs or upgrades, so the numbers are approximate.Sample: 307,131 runs, updated December 11.RelatedMidway of Madness overview: heroes, rules, difficultiesAll items and relics with recipesFAQWho is the best hero in Midway of Madness?▾In our sample the best heroes by team win share are: Largo (59.5%), Legion Commander (57.4%) and Marci (56.7%). This is no guarantee of a win: the API does not show difficulty or player skill.Which items should I build in Midway of Madness?▾Runs most often end in a win when the build includes: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze. Recipes and costs of every item are on the Items and recipes page.Who should a new player start with in Midway of Madness?▾Eight heroes are unlocked from the start. In our stats the best of them are: Legion Commander, Hoodwink and Timbersaw.Where does the meta data come from?▾From the Steam Web API: StatsDota takes a sample of fresh runs of the mode, counts hero win share and item frequency and refreshes the data every 10 minutes.",
+      "text": "Home/Midway of Madness/MetaMidway of Madness meta: best heroes and itemsWho is strongest in the Dark Carnival co-op mode, what winners build and who to start with. Everything is counted from real runs in the Steam Web API, nothing is made up.Overview and heroesMeta and best heroesItems and recipesIn shortBest heroes by team win share: Largo (59.3%), Legion Commander (57.2%) and Marci (56.6%).A new player can start with the heroes that are unlocked from the beginning: Legion Commander, Hoodwink and Timbersaw.Items teams win with most often: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze.Best heroes in Midway of MadnessRanked by the lower bound of the 95% interval of the team win share: the more runs and the higher the share, the higher the hero. Heroes with a small sample are left out.1.LargoTopwin share 59.3% · 23,891 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →2.Legion CommanderTopUnlocked from startwin share 57.2% · 101,361 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →3.MarciTopwin share 56.6% · 16,427 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →4.MiranaStrongwin share 55.5% · 18,538 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →5.HoodwinkStrongUnlocked from startwin share 54.9% · 69,439 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →6.VenomancerStrongwin share 54.8% · 42,950 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →7.TimbersawUnlocked from startwin share 53.9% · 66,271 runsItems: Kaya and Sange, Aghanim's Scepter, Guardian Greaves, Shiva's GuardGuide: skills and items →8.Dark SeerUnlocked from startwin share 53.8% · 58,573 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →9.Muertawin share 52.9% · 58,906 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →10.KunkkaUnlocked from startwin share 52.6% · 91,544 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →Best items and relicsItems by team win share, adjusted for sample size. Consumables and scrolls are not counted. Names with a recipe link to the item page.1. Ballistarecipewin share 79.3% · 46,985 runs2. Parasmawin share 78.9% · 33,136 runs3. Timeless Relicrecipewin share 77.8% · 38,363 runs4. Spell Prismrecipewin share 77.1% · 73,959 runs5. Watcher's Gazerecipewin share 75.3% · 75,635 runs6. Tridentrecipewin share 74.4% · 28,185 runs7. Treads of Ermacorrecipewin share 74.2% · 83,659 runs8. Wand Of The Brinewin share 73.3% · 29,829 runs9. Slippers of the Abyssrecipewin share 72.9% · 50,577 runs10. Paladin Swordrecipewin share 72.6% · 45,268 runsWhat to buy firstIn short and mid-length runs players most often end with: Boots of Speed, Power Treads, Phase Boots, Morbid Mask, Gloves of Haste and Crystalys. The Steam API does not give the buying order; these are the most common items at the end of a run.How to read the numbersA high win share for a late item does not mean the item causes the win: expensive items are built in long runs, and wins only happen in long runs. The API does not show difficulty, souvenirs or upgrades, so the numbers are approximate.Sample: 310,147 runs, updated December 11.RelatedMidway of Madness overview: heroes, rules, difficultiesAll items and relics with recipesFAQWho is the best hero in Midway of Madness?▾In our sample the best heroes by team win share are: Largo (59.3%), Legion Commander (57.2%) and Marci (56.6%). This is no guarantee of a win: the API does not show difficulty or player skill.Which items should I build in Midway of Madness?▾Runs most often end in a win when the build includes: Ballista, Parasma, Timeless Relic, Spell Prism and Watcher's Gaze. Recipes and costs of every item are on the Items and recipes page.Who should a new player start with in Midway of Madness?▾Eight heroes are unlocked from the start. In our stats the best of them are: Legion Commander, Hoodwink and Timbersaw.Where does the meta data come from?▾From the Steam Web API: StatsDota takes a sample of fresh runs of the mode, counts hero win share and item frequency and refreshes the data every 10 minutes.",
       "images": [
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/largo.png",
           "alt": "Largo",
           "title": "",
-          "context": "1.LargoTopwin share 59.5% · 23,738 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →"
+          "context": "1.LargoTopwin share 59.3% · 23,891 runsItems: Aghanim's Scepter, Kaya and Sange, Guardian Greaves, Ristul's DevotionGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png",
           "alt": "Legion Commander",
           "title": "",
-          "context": "2.Legion CommanderTopUnlocked from startwin share 57.4% · 100,455 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →"
+          "context": "2.Legion CommanderTopUnlocked from startwin share 57.2% · 101,361 runsItems: Assault Cuirass, Daedalus, Berserker's Sabatons, Ristul's DevotionGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/marci.png",
           "alt": "Marci",
           "title": "",
-          "context": "3.MarciTopwin share 56.7% · 16,319 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →"
+          "context": "3.MarciTopwin share 56.6% · 16,427 runsItems: Aghanim's Scepter, Daedalus, Satanic, Berserker's SabatonsGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
           "alt": "Mirana",
           "title": "",
-          "context": "4.MiranaStrongwin share 55.8% · 18,413 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →"
+          "context": "4.MiranaStrongwin share 55.5% · 18,538 runsItems: Aghanim's Scepter, Hydra's Breath, Mjollnir, DaedalusGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png",
           "alt": "Hoodwink",
           "title": "",
-          "context": "5.HoodwinkStrongUnlocked from startwin share 55.2% · 68,924 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →"
+          "context": "5.HoodwinkStrongUnlocked from startwin share 54.9% · 69,439 runsItems: Mjollnir, Daedalus, Hydra's Breath, DesolatorGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/venomancer.png",
           "alt": "Venomancer",
           "title": "",
-          "context": "6.VenomancerStrongwin share 55.0% · 42,652 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →"
+          "context": "6.VenomancerStrongwin share 54.8% · 42,950 runsItems: Aghanim's Scepter, Octarine Core, Aether Lens, Guardian GreavesGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png",
           "alt": "Timbersaw",
           "title": "",
-          "context": "7.TimbersawUnlocked from startwin share 54.0% · 65,792 runsItems: Kaya and Sange, Aghanim's Scepter, Shiva's Guard, Guardian GreavesGuide: skills and items →"
+          "context": "7.TimbersawUnlocked from startwin share 53.9% · 66,271 runsItems: Kaya and Sange, Aghanim's Scepter, Guardian Greaves, Shiva's GuardGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_seer.png",
           "alt": "Dark Seer",
           "title": "",
-          "context": "8.Dark SeerUnlocked from startwin share 53.9% · 58,267 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →"
+          "context": "8.Dark SeerUnlocked from startwin share 53.8% · 58,573 runsItems: Aghanim's Scepter, Shiva's Guard, Ristul's Devotion, Guardian GreavesGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/muerta.png",
           "alt": "Muerta",
           "title": "",
-          "context": "9.Muertawin share 53.2% · 58,411 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →"
+          "context": "9.Muertawin share 52.9% · 58,906 runsItems: Mjollnir, Hydra's Breath, Daedalus, CrystalysGuide: skills and items →"
         },
         {
           "src": "https://cdn.steamstatic.com/apps/dota2/images/dota_react/heroes/kunkka.png",
           "alt": "Kunkka",
           "title": "",
-          "context": "10.KunkkaUnlocked from startwin share 52.8% · 90,870 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →"
+          "context": "10.KunkkaUnlocked from startwin share 52.6% · 91,544 runsItems: Aghanim's Scepter, Daedalus, Octarine Core, Berserker's SabatonsGuide: skills and items →"
         },
         {
           "src": "https://statsdota.com/dota/items/ballista.png",
           "alt": "Ballista",
           "title": "",
-          "context": "1. Ballistarecipewin share 79.5% · 46,612 runs"
+          "context": "1. Ballistarecipewin share 79.3% · 46,985 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/devastator.png",
           "alt": "Parasma",
           "title": "",
-          "context": "2. Parasmawin share 79.0% · 32,925 runs"
+          "context": "2. Parasmawin share 78.9% · 33,136 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/timeless_relic.png",
           "alt": "Timeless Relic",
           "title": "",
-          "context": "3. Timeless Relicrecipewin share 78.0% · 38,112 runs"
+          "context": "3. Timeless Relicrecipewin share 77.8% · 38,363 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/spell_prism.png",
           "alt": "Spell Prism",
           "title": "",
-          "context": "4. Spell Prismrecipewin share 77.4% · 73,178 runs"
+          "context": "4. Spell Prismrecipewin share 77.1% · 73,959 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/watchers_gaze.png",
           "alt": "Watcher's Gaze",
           "title": "",
-          "context": "5. Watcher's Gazerecipewin share 75.4% · 75,071 runs"
+          "context": "5. Watcher's Gazerecipewin share 75.3% · 75,635 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/trident.png",
           "alt": "Trident",
           "title": "",
-          "context": "6. Tridentrecipewin share 74.7% · 27,800 runs"
+          "context": "6. Tridentrecipewin share 74.4% · 28,185 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/treads_of_ermacor.png",
           "alt": "Treads of Ermacor",
           "title": "",
-          "context": "7. Treads of Ermacorrecipewin share 74.6% · 82,569 runs"
+          "context": "7. Treads of Ermacorrecipewin share 74.2% · 83,659 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/wand_of_the_brine.png",
           "alt": "Wand Of The Brine",
           "title": "",
-          "context": "8. Wand Of The Brinewin share 73.4% · 29,672 runs"
+          "context": "8. Wand Of The Brinewin share 73.3% · 29,829 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/slippers_of_the_abyss.png",
           "alt": "Slippers of the Abyss",
           "title": "",
-          "context": "9. Slippers of the Abyssrecipewin share 73.2% · 50,168 runs"
+          "context": "9. Slippers of the Abyssrecipewin share 72.9% · 50,577 runs"
         },
         {
           "src": "https://statsdota.com/dota/items/paladin_sword.png",
           "alt": "Paladin Sword",
           "title": "",
-          "context": "10. Paladin Swordrecipewin share 72.9% · 44,875 runs"
+          "context": "10. Paladin Swordrecipewin share 72.6% · 45,268 runs"
         },
         {
           "src": "https://statsdota.com/ads/1win/1win-320x100.jpg",
@@ -134,12 +134,12 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:31:23.148Z"
+      "fetchedAt": "2026-12-11T03:20:46.268Z"
     },
     "items": {
       "url": "https://statsdota.com/en/events/balagan-bezumiya/items",
       "title": "Midway of Madness items and relics: recipes and costs",
-      "text": "Home/Midway of Madness/ItemsMidway of Madness items and relics: recipes and costsMidway of Madness has special items, relics (called antiques in the English client), built from ordinary components and a recipe scroll. This page lists recipes, costs and stats of the 13 new items that show up in our data, from Ballista to Trident.Overview and heroesMeta and best heroesItems and recipesHow relics are builtA relic is built in the shop from components, and if the recipe has a scroll you buy it separately. The scroll cost and the total from base materials are shown for every item.Some relics are built through an intermediate item: Ballista needs Enchanted Quiver and Treads of Ermacor needs Vambrace. These recipes are written out under each card.Two items on the list are not relics but new regular items: Ristul's Devotion and Berserker's Sabatons. Players buy them in Midway of Madness very often, so they are here too.Recipes of all itemsBallistaTotal6,500=Enchanted Quiver+Dragon Lance+recipe scroll 1,800Enchanted Quiveris built fromBroadsword+Staff of Wizardry+recipe scroll 700(total 2,700)Details: recipe, abilities and stats →Spell PrismTotal5,400=Quickening Charm+Ultimate Orb+recipe scroll 600Quickening Charmis built fromPerseverance+recipe scroll 600(total 2,000)Details: recipe, abilities and stats →Treads of ErmacorTotal5,400=Power Treads+Vambrace+recipe scroll 2,000Vambraceis built from2× Bracer+recipe scroll 990or2× Null Talisman+recipe scroll 990or2× Wraith Band+recipe scroll 990(total 2,000)Details: recipe, abilities and stats →Timeless RelicTotal4,650=✦Fairy's Trinket+Mystic Staff+recipe scroll 1,000✦Fairy's Trinketis built fromFluffy Hat+Mantle of Intelligence+recipe scroll 460(total 850)Details: recipe, abilities and stats →Watcher's GazeTotal5,975=Desolator+Helm of Iron Will+recipe scroll 1,500Details: recipe, abilities and stats →Slippers of the AbyssTotal5,700shop price 5,800=Phase Boots+Mask of Madness+Talisman of Evasion+recipe scroll 1,150Details: recipe, abilities and stats →Paladin SwordTotal4,850shop price 4,950=Sange+Vampire Fangs+recipe scroll 1,000Vampire Fangsis built fromMorbid Mask+Voodoo Mask+recipe scroll 300(total 1,850)Details: recipe, abilities and stats →Wand of the BrineTotal5,400shop price 5,500=Mystic Staff+Kaya+recipe scroll 600Details: recipe, abilities and stats →Havoc HammerTotal5,300=Reaver+Chasm Stone+Mithril Hammer+no scrollDetails: recipe, abilities and stats →Giant's RingTotal5,700=Ring of Health+Reaver+Ogre Axe+recipe scroll 1,200Details: recipe, abilities and stats →TridentTotal7,000=Kaya+Sange+Yasha+recipe scroll 1,000orKaya and Sange+Yasha+recipe scroll 1,000orSange and Yasha+Kaya+recipe scroll 1,000orYasha and Kaya+Sange+recipe scroll 1,000Details: recipe, abilities and stats →Ristul's DevotionTotal3,800=Vladmir's Offering+Splintmail+Voodoo Mask+no scrollDetails: recipe, abilities and stats →Berserker's SabatonsTotal5,950=Phase Boots+Armlet of Mordiggian+recipe scroll 2,000Details: recipe, abilities and stats →Summary tableItemCostWhat it givesIn runsBallistaБаллиста6,500 gold+15 damage, +15 agility, +10 strength, +10 intelligence3.8%Spell Prism5,400 gold+15 all attributes, +20% cooldown reduction, +8 health regeneration, +4 mana regeneration6.0%Treads of Ermacor5,400 gold+70 movement speed, +30 attack speed, +12 all attributes, +30 chosen attribute6.7%Timeless Relic4,650 gold+225 health, +35 intelligence, +15% spell damage, +15% debuff duration3.1%Watcher's Gaze5,975 gold+80 damage, +8 armor, +8 health regeneration6.1%Slippers of the Abyss5,800 gold+65 movement speed, +50 damage (melee), +25 damage (ranged), +6 armor4.1%Paladin SwordМеч паладина4,950 gold+45 damage, +20 strength, +30% slow resistance, +15% health restoration amplification3.7%Wand of the Brine5,500 gold+50 intelligence, +10% spell damage, +20% mana regeneration amplificationno dataHavoc Hammer5,300 gold+35 damage, +35 strength, +60 spell area radius2.9%Giant's Ring5,700 gold+40 strength, +5 health regeneration4.5%TridentТрезубец7,000 gold+30 all attributes, +30 damage, +30% status resistance, +30% slow resistance2.3%Ristul's Devotion3,800 gold+8 armor, +1 mana regeneration9.6%Berserker's Sabatons5,950 gold+55 movement speed (melee), +45 movement speed (ranged), +40 damage, +30 attack speed9.4%Components and costs come from the game files (Dark Carnival mode and the base Dota 2 items). Share of players: how many players had the item in the inventory at the end of a run in our sample. Item usage data: a sample of 307,131 runs.RelatedMidway of Madness overview: heroes, rules, difficultiesMidway of Madness meta: best heroes and itemsFAQWhat are relics in Midway of Madness?▾Special items of the mode (antiques in the English client). They are built in the shop from ordinary components and a recipe scroll and give large stat bonuses and unique abilities.Which relic is the most expensive?▾Of the items on this page the most expensive is Trident at 7,000 gold. It is built from Kaya, Sange and Yasha and a 1,000 gold recipe scroll.What is Ballista built from?▾Ballista is built from Enchanted Quiver, Dragon Lance and a 1,800 gold recipe scroll. 6,500 gold in total.Where do the recipes come from?▾From the game files: Dark Carnival mode items and the base Dota 2 items. We checked them against the Midway of Madness recipe table.",
+      "text": "Home/Midway of Madness/ItemsMidway of Madness items and relics: recipes and costsMidway of Madness has special items, relics (called antiques in the English client), built from ordinary components and a recipe scroll. This page lists recipes, costs and stats of the 13 new items that show up in our data, from Ballista to Trident.Overview and heroesMeta and best heroesItems and recipesHow relics are builtA relic is built in the shop from components, and if the recipe has a scroll you buy it separately. The scroll cost and the total from base materials are shown for every item.Some relics are built through an intermediate item: Ballista needs Enchanted Quiver and Treads of Ermacor needs Vambrace. These recipes are written out under each card.Two items on the list are not relics but new regular items: Ristul's Devotion and Berserker's Sabatons. Players buy them in Midway of Madness very often, so they are here too.Recipes of all itemsBallistaTotal6,500=Enchanted Quiver+Dragon Lance+recipe scroll 1,800Enchanted Quiveris built fromBroadsword+Staff of Wizardry+recipe scroll 700(total 2,700)Details: recipe, abilities and stats →Spell PrismTotal5,400=Quickening Charm+Ultimate Orb+recipe scroll 600Quickening Charmis built fromPerseverance+recipe scroll 600(total 2,000)Details: recipe, abilities and stats →Treads of ErmacorTotal5,400=Power Treads+Vambrace+recipe scroll 2,000Vambraceis built from2× Bracer+recipe scroll 990or2× Null Talisman+recipe scroll 990or2× Wraith Band+recipe scroll 990(total 2,000)Details: recipe, abilities and stats →Timeless RelicTotal4,650=✦Fairy's Trinket+Mystic Staff+recipe scroll 1,000✦Fairy's Trinketis built fromFluffy Hat+Mantle of Intelligence+recipe scroll 460(total 850)Details: recipe, abilities and stats →Watcher's GazeTotal5,975=Desolator+Helm of Iron Will+recipe scroll 1,500Details: recipe, abilities and stats →Slippers of the AbyssTotal5,700shop price 5,800=Phase Boots+Mask of Madness+Talisman of Evasion+recipe scroll 1,150Details: recipe, abilities and stats →Paladin SwordTotal4,850shop price 4,950=Sange+Vampire Fangs+recipe scroll 1,000Vampire Fangsis built fromMorbid Mask+Voodoo Mask+recipe scroll 300(total 1,850)Details: recipe, abilities and stats →Wand of the BrineTotal5,400shop price 5,500=Mystic Staff+Kaya+recipe scroll 600Details: recipe, abilities and stats →Havoc HammerTotal5,300=Reaver+Chasm Stone+Mithril Hammer+no scrollDetails: recipe, abilities and stats →Giant's RingTotal5,700=Ring of Health+Reaver+Ogre Axe+recipe scroll 1,200Details: recipe, abilities and stats →TridentTotal7,000=Kaya+Sange+Yasha+recipe scroll 1,000orKaya and Sange+Yasha+recipe scroll 1,000orSange and Yasha+Kaya+recipe scroll 1,000orYasha and Kaya+Sange+recipe scroll 1,000Details: recipe, abilities and stats →Ristul's DevotionTotal3,800=Vladmir's Offering+Splintmail+Voodoo Mask+no scrollDetails: recipe, abilities and stats →Berserker's SabatonsTotal5,950=Phase Boots+Armlet of Mordiggian+recipe scroll 2,000Details: recipe, abilities and stats →Summary tableItemCostWhat it givesIn runsBallistaБаллиста6,500 gold+15 damage, +15 agility, +10 strength, +10 intelligence3.8%Spell Prism5,400 gold+15 all attributes, +20% cooldown reduction, +8 health regeneration, +4 mana regeneration6.0%Treads of Ermacor5,400 gold+70 movement speed, +30 attack speed, +12 all attributes, +30 chosen attribute6.7%Timeless Relic4,650 gold+225 health, +35 intelligence, +15% spell damage, +15% debuff duration3.1%Watcher's Gaze5,975 gold+80 damage, +8 armor, +8 health regeneration6.1%Slippers of the Abyss5,800 gold+65 movement speed, +50 damage (melee), +25 damage (ranged), +6 armor4.1%Paladin SwordМеч паладина4,950 gold+45 damage, +20 strength, +30% slow resistance, +15% health restoration amplification3.7%Wand of the Brine5,500 gold+50 intelligence, +10% spell damage, +20% mana regeneration amplificationno dataHavoc Hammer5,300 gold+35 damage, +35 strength, +60 spell area radius2.9%Giant's Ring5,700 gold+40 strength, +5 health regeneration4.5%TridentТрезубец7,000 gold+30 all attributes, +30 damage, +30% status resistance, +30% slow resistance2.3%Ristul's Devotion3,800 gold+8 armor, +1 mana regeneration9.6%Berserker's Sabatons5,950 gold+55 movement speed (melee), +45 movement speed (ranged), +40 damage, +30 attack speed9.4%Components and costs come from the game files (Dark Carnival mode and the base Dota 2 items). Share of players: how many players had the item in the inventory at the end of a run in our sample. Item usage data: a sample of 309,136 runs.RelatedMidway of Madness overview: heroes, rules, difficultiesMidway of Madness meta: best heroes and itemsFAQWhat are relics in Midway of Madness?▾Special items of the mode (antiques in the English client). They are built in the shop from ordinary components and a recipe scroll and give large stat bonuses and unique abilities.Which relic is the most expensive?▾Of the items on this page the most expensive is Trident at 7,000 gold. It is built from Kaya, Sange and Yasha and a 1,000 gold recipe scroll.What is Ballista built from?▾Ballista is built from Enchanted Quiver, Dragon Lance and a 1,800 gold recipe scroll. 6,500 gold in total.Where do the recipes come from?▾From the game files: Dark Carnival mode items and the base Dota 2 items. We checked them against the Midway of Madness recipe table.",
       "images": [
         {
           "src": "https://statsdota.com/dota/items/ballista.png",
@@ -454,7 +454,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:31:23.332Z"
+      "fetchedAt": "2026-12-11T03:20:46.485Z"
     },
     "souvenirs": {
       "url": "https://midwaymadness.org/souvenirs",
@@ -474,12 +474,12 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:31:23.939Z"
+      "fetchedAt": "2026-12-11T03:20:46.820Z"
     },
     "builds": {
       "url": "https://midwaymadness.org/builds",
       "title": "Player Builds",
-      "text": "Player BuildsEquipment, augments and souvenirs come from match results. Switch between all four teammates.Import MatchPublic buildsMy publicationsSaved buildsLeaderboard606 player publicationsShow translationNew or updated builds take time to translate. The original text is shown until a translation is ready.Search6+Filters▾Difficulty6+ · Insanity5 · Puppet King4 · Harlequin3 · Jester2 · Joker1 · ClownAll difficultiesDifficulty6+ · Insanity5 · Puppet King4 · Harlequin3 · Jester2 · Joker1 · ClownAll difficultiesAll Insanity (6+)1414 · Insanity 9141313 · Insanity 8131212 · Insanity 7121111 · Insanity 6111010 · Insanity 51099 · Insanity 4988 · Insanity 3877 · Insanity 276 · Insanity 16Sort byNewestDamageBoss damageHealingDamage takenKillsDeaths (fewest)Run timeFinal Boss damageFinal Boss shareFinal Boss defeat time✦Souvenir filter · Pick a hero firstBy featured heroSelect a portrait to filter. Select again to clear.All heroes1Arc Warden20Axe4Bex & Bogg15Crystal Maiden11Dark Seer3Dawnbreaker52Gyrocopter46Hoodwink4Invoker2Keeper of the Light14Kez44Kunkka8Largo39Legion Commander26Lina19Marci19Mars4Mirana39Muerta1Oracle23Snapfire85Sniper1Spirit Breaker10Techies21Timbersaw48Troll Warlord3Ursa16Venomancer16Void Spirit12WindrangerAuto Attack HoodwinkHoodwink · Row Exellous · Dec 11TeamDamage2,094,561Boss damage131,118Healing38,849Damage taken71,455Kills1,516Deaths2Run Time44:52Final Boss DMG95,791Final Boss Time9m 47sPlannerDamage Build Arc wardenArc Warden · Dice ッ · Dec 11TeamDamage919,168Boss damage111,247Healing54,925Damage taken180,335Kills1,080Deaths3Run Time37:53Final Boss DMG98,814Final Boss Time2m 43sPlannerCHAINSAWTroll Warlord · Player · Dec 11TeamDamage913,622Boss damage189,874Healing50,974Damage taken49,048Kills821Deaths8Run Time41:19Final Boss DMG175,336Final Boss Time0m 35sPlannerlina ult stackLina · Player · Dec 11TeamDamage789,870Boss damage226,036Healing30,158Damage taken71,709Kills541Deaths3Run Time39:38Final Boss DMG191,497Final Boss Time3m 0sPlannerCaptain Crit SparrowKunkka · Entrane · Dec 11TeamDamage2,184,963Boss damage253,182Healing73,100Damage taken68,338Kills1,704Deaths6Run Time46:05Final Boss DMG241,372Final Boss Time1m 58sPlannerTorrent solo levelingKunkka · Player · Dec 11TeamDamage1,897,838Boss damage159,892Healing24,795Damage taken55,920Kills1,792Deaths9Run Time43:17Final Boss DMG132,728Final Boss Time3m 49sPlanner7CappuccinoSniper · Cappuccino · Dec 11TeamDamage3,179,853Boss damage219,868Healing36,075Damage taken56,134Kills3,156Deaths0Run Time38:25Final Boss DMG170,103Final Boss Time2m 59sPlannerActually good CM itemsCrystal Maiden · Fenex-VendettA · Dec 11TeamDamage731,070Boss damage92,031Healing26,707Damage taken47,211Kills1,041Deaths5Run Time43:45Final Boss DMG69,999Final Boss Time7m 43sPlannerwowMuerta · Player · Dec 10TeamDamage1,213,256Boss damage162,699Healing17,175Damage taken41,094Kills898Deaths11Run Time39:02Final Boss DMG127,147Final Boss Time3m 37sPlannertanky bearUrsa · Bearodactyl · Dec 10TeamDamage971,670Boss damage91,855Healing116,729Damage taken216,631Kills883Deaths7Run Time40:49Final Boss DMG61,741Final Boss Time4m 32sPlannerGyro Flak cannon dmgGyrocopter · Player · Dec 10TeamDamage2,022,724Boss damage85,633Healing7,829Damage taken54,760Kills2,264Deaths4Run Time44:06Final Boss DMG72,561Final Boss Time2m 45sPlannerVelocidad de ataque y supervivenciaSniper · Player · Dec 10TeamDamage826,899Boss damage76,415Healing42,660Damage taken78,500Kills698Deaths11Run Time49:12Final Boss DMG62,782Final Boss Time5m 10sPlannerDiff 5 ursaUrsa · Player · Dec 10TeamDamage822,324Boss damage66,674Healing93,913Damage taken92,977Kills589Deaths9Run Time39:23Final Boss DMG46,955Final Boss Time3m 49sPlannerMana Shield TimberTimbersaw · Maj · Dec 10TeamDamage1,924,529Boss damage157,838Healing13,612Damage taken15,748Kills1,815Deaths4Run Time46:43Final Boss DMG124,808Final Boss Time7m 56sPlanner7lazy turret buildWindranger · Player · Dec 10TeamDamage1,219,069Boss damage251,362Healing60,551Damage taken51,296Kills1,032Deaths7Run Time42:32Final Boss DMG223,012Final Boss Time4m 43sPlannerPerma evade with perma 790% critWindranger · Player · Dec 10TeamDamage1,274,265Boss damage269,781Healing25,264Damage taken45,805Kills931Deaths3Run Time39:56Final Boss DMG236,516Final Boss Time1m 38sPlannerTANKING + CDAghanim ClearedMars · Player · Dec 10TeamDamage659,967Boss damage17,079Healing70,759Damage taken63,363Kills789Deaths4Run Time37:45Aghanim DMG9,674Aghanim Time2m 6sPlannerez midKunkka · Player · Dec 10TeamDamage921,840Boss damage66,002Healing56,418Damage taken62,363Kills1,156Deaths2Run Time40:48Final Boss DMG50,227Final Boss Time2m 55sPlannerWall Across the MapMars · Aratha · Dec 10TeamDamage2,297,024Boss damage63,585Healing73,392Damage taken88,282Kills2,341Deaths2Run Time42:32Final Boss DMG56,932Final Boss Time4m 59sPlannerbeybladeTroll Warlord · Player · Dec 10TeamDamage1,482,300Boss damage174,798Healing40,973Damage taken59,541Kills1,444Deaths5Run Time39:37Final Boss DMG139,687Final Boss Time2m 49sPlannerDamage and supportWindranger · shadowhite29 · Dec 10TeamDamage1,933,730Boss damage147,020Healing39,151Damage taken71,966Kills1,510Deaths5Run Time43:34Final Boss DMG112,003Final Boss Time—PlannerScattering prismWindranger · Player · Dec 10TeamDamage1,933,003Boss damage154,503Healing33,682Damage taken82,604Kills1,947Deaths3Run Time41:39Final Boss DMG120,614Final Boss Time3m 20sPlanner1Mars · Player · Dec 10TeamDamage810,327Boss damage22,819Healing55,592Damage taken53,365Kills1,174Deaths4Run Time37:03Final Boss DMG13,151Final Boss Time0m 57sPlannerUtilityDark Seer · Player · Dec 10TeamDamage398,052Boss damage51,302Healing32,228Damage taken73,197Kills745Deaths5Run Time40:55Final Boss DMG37,694Final Boss Time7m 0sPlanner‹ Previous12…26Next ›1–24 / 606 buildsHave a feature idea or UX suggestion for this page?Suggest an improvement →",
+      "text": "Player BuildsEquipment, augments and souvenirs come from match results. Switch between all four teammates.Import MatchPublic buildsMy publicationsSaved buildsLeaderboard618 player publicationsShow translationNew or updated builds take time to translate. The original text is shown until a translation is ready.Search6+Filters▾Difficulty6+ · Insanity5 · Puppet King4 · Harlequin3 · Jester2 · Joker1 · ClownAll difficultiesDifficulty6+ · Insanity5 · Puppet King4 · Harlequin3 · Jester2 · Joker1 · ClownAll difficultiesAll Insanity (6+)1414 · Insanity 9141313 · Insanity 8131212 · Insanity 7121111 · Insanity 6111010 · Insanity 51099 · Insanity 4988 · Insanity 3877 · Insanity 276 · Insanity 16Sort byNewestDamageBoss damageHealingDamage takenKillsDeaths (fewest)Run timeFinal Boss damageFinal Boss shareFinal Boss defeat time✦Souvenir filter · Pick a hero firstBy featured heroSelect a portrait to filter. Select again to clear.All heroes1Arc Warden20Axe4Bex & Bogg15Crystal Maiden11Dark Seer3Dawnbreaker52Gyrocopter47Hoodwink4Invoker2Keeper of the Light14Kez44Kunkka9Largo40Legion Commander26Lina19Marci20Mars4Mirana39Muerta1Oracle23Snapfire89Sniper1Spirit Breaker11Techies21Timbersaw50Troll Warlord3Ursa16Venomancer16Void Spirit13WindrangerEasy breezyWindranger · Player · Dec 11TeamDamage3,010,586Boss damage168,479Healing50,331Damage taken111,044Kills2,417Deaths3Run Time41:03Final Boss DMG136,154Final Boss Time5m 44sPlannerMax Win BuildHoodwink · Player · Dec 11TeamDamage2,626,913Boss damage119,452Healing4,729Damage taken43,456Kills2,390Deaths5Run Time38:17Final Boss DMG87,939Final Boss Time2m 2sPlannerHealing GalingLargo · Leaf · Dec 11TeamDamage605,357Boss damage18,803Healing129,695Damage taken109,061Kills825Deaths9Run Time46:37Final Boss DMG14,314Final Boss Time6m 19sPlannerTechies, 247W damage: team wiped, boss phase two solo after 17 minutesTechies · 风吹姬吧蛋狂摇 · Dec 11TeamDamage2,476,619Boss damage159,658Healing15,797Damage taken23,972Kills1,652Deaths4Run Time58:04Final Boss DMG147,914Final Boss Time17m 2sPlanner9youtube.com/@Dota2ClipesSniper · Cappuccino · Dec 11TeamDamage2,022,766Boss damage173,669Healing23,094Damage taken72,015Kills2,153Deaths5Run Time40:29Final Boss DMG131,981Final Boss Time2m 54sPlanner10youtube.com/@Dota2ClipesSniper · Cappuccino · Dec 11TeamDamage2,425,336Boss damage257,481Healing26,052Damage taken56,212Kills2,030Deaths6Run Time40:05Final Boss DMG230,011Final Boss Time2m 47sPlannerLegion Sniper still gets it doneAghanim ClearedSniper · zz · Dec 11TeamDamage1,467,473Boss damage248,083Healing36,374Damage taken57,551Kills968Deaths6Run Time38:51Aghanim DMG220,035Aghanim Time1m 33sPlannerDuel on RepeatMars · Player · Dec 11TeamDamage1,080,846Boss damage33,729Healing72,641Damage taken86,758Kills1,144Deaths9Run Time40:33Final Boss DMG25,798Final Boss Time4m 19sPlannerHealing LineupLegion Commander · Healing Lineup · Dec 11TeamDamage542,128Boss damage49,811Healing130,148Damage taken111,644Kills617Deaths4Run Time43:36Final Boss DMG34,372Final Boss Time2m 40sPlanner12Hack-and-Slash TrollTroll Warlord · Player · Dec 11TeamDamage1,789,264Boss damage483,723Healing53,490Damage taken81,609Kills768Deaths3Run Time48:31Final Boss DMG458,922Final Boss Time3m 27sPlannerEZ SniperSniper · Player · Dec 11TeamDamage1,455,703Boss damage198,404Healing42,248Damage taken53,408Kills1,467Deaths6Run Time39:31Final Boss DMG170,090Final Boss Time—PlannerlouloulouTroll Warlord · Player · Dec 11TeamDamage682,355Boss damage191,438Healing79,521Damage taken137,255Kills522Deaths8Run Time47:28Final Boss DMG172,090Final Boss Time2m 39sPlannerAuto Attack HoodwinkHoodwink · Row Exellous · Dec 11TeamDamage2,094,561Boss damage131,118Healing38,849Damage taken71,455Kills1,516Deaths2Run Time44:52Final Boss DMG95,791Final Boss Time9m 47sPlannerDamage Build Arc wardenArc Warden · Dice ッ · Dec 11TeamDamage919,168Boss damage111,247Healing54,925Damage taken180,335Kills1,080Deaths3Run Time37:53Final Boss DMG98,814Final Boss Time2m 43sPlannerCHAINSAWTroll Warlord · Player · Dec 11TeamDamage913,622Boss damage189,874Healing50,974Damage taken49,048Kills821Deaths8Run Time41:19Final Boss DMG175,336Final Boss Time0m 35sPlannerlina ult stackLina · Player · Dec 11TeamDamage789,870Boss damage226,036Healing30,158Damage taken71,709Kills541Deaths3Run Time39:38Final Boss DMG191,497Final Boss Time3m 0sPlannerCaptain Crit SparrowKunkka · Entrane · Dec 11TeamDamage2,184,963Boss damage253,182Healing73,100Damage taken68,338Kills1,704Deaths6Run Time46:05Final Boss DMG241,372Final Boss Time1m 58sPlannerTorrent solo levelingKunkka · Player · Dec 11TeamDamage1,897,838Boss damage159,892Healing24,795Damage taken55,920Kills1,792Deaths9Run Time43:17Final Boss DMG132,728Final Boss Time3m 49sPlanner7youtube.com/@Dota2ClipesSniper · Cappuccino · Dec 11TeamDamage3,179,853Boss damage219,868Healing36,075Damage taken56,134Kills3,156Deaths0Run Time38:25Final Boss DMG170,103Final Boss Time2m 59sPlannerActually good CM itemsCrystal Maiden · Fenex-VendettA · Dec 11TeamDamage731,070Boss damage92,031Healing26,707Damage taken47,211Kills1,041Deaths5Run Time43:45Final Boss DMG69,999Final Boss Time7m 43sPlannerwowMuerta · Player · Dec 10TeamDamage1,213,256Boss damage162,699Healing17,175Damage taken41,094Kills898Deaths11Run Time39:02Final Boss DMG127,147Final Boss Time3m 37sPlannertanky bearUrsa · Bearodactyl · Dec 10TeamDamage971,670Boss damage91,855Healing116,729Damage taken216,631Kills883Deaths7Run Time40:49Final Boss DMG61,741Final Boss Time4m 32sPlannerGyro Flak cannon dmgGyrocopter · Player · Dec 10TeamDamage2,022,724Boss damage85,633Healing7,829Damage taken54,760Kills2,264Deaths4Run Time44:06Final Boss DMG72,561Final Boss Time2m 45sPlannerVelocidad de ataque y supervivenciaSniper · Player · Dec 10TeamDamage826,899Boss damage76,415Healing42,660Damage taken78,500Kills698Deaths11Run Time49:12Final Boss DMG62,782Final Boss Time5m 10sPlanner‹ Previous12…26Next ›1–24 / 618 buildsHave a feature idea or UX suggestion for this page?Suggest an improvement →",
       "images": [
         {
           "src": "https://midwaymadness.org/_a/icon.b7b6b977b4.svg",
@@ -587,7 +587,7 @@
           "src": "https://midwaymadness.org/stage/pb-image-3461c1626fcd3784c6d2.webp",
           "alt": "",
           "title": "",
-          "context": "46Hoodwink"
+          "context": "47Hoodwink"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-8dd16a6ee09cfe0fde5b.webp",
@@ -617,13 +617,13 @@
           "src": "https://midwaymadness.org/stage/pb-image-0f0f3fe38cd8a27f8c5b.webp",
           "alt": "",
           "title": "",
-          "context": "8Largo"
+          "context": "9Largo"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-027397ed861267af4d93.webp",
           "alt": "",
           "title": "",
-          "context": "39Legion Commander"
+          "context": "40Legion Commander"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-9f3f4e936a05e1627365.webp",
@@ -641,7 +641,7 @@
           "src": "https://midwaymadness.org/stage/pb-image-e1de650d8a94b9d4cc37.webp",
           "alt": "",
           "title": "",
-          "context": "19Mars"
+          "context": "20Mars"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-3385f8ee8246b84bd133.webp",
@@ -671,7 +671,7 @@
           "src": "https://midwaymadness.org/stage/pb-image-23e7ca18c3f6950b8bca.webp",
           "alt": "",
           "title": "",
-          "context": "85Sniper"
+          "context": "89Sniper"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-8c27d3e07b68396ecb4c.webp",
@@ -683,7 +683,7 @@
           "src": "https://midwaymadness.org/stage/pb-image-b1552dcaaaa250b624b6.webp",
           "alt": "",
           "title": "",
-          "context": "10Techies"
+          "context": "11Techies"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-e1de28ca0a273a55e809.webp",
@@ -695,7 +695,7 @@
           "src": "https://midwaymadness.org/stage/pb-image-d939cf82397a6cf776ad.webp",
           "alt": "",
           "title": "",
-          "context": "48Troll Warlord"
+          "context": "50Troll Warlord"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-315d7eb25b10a881c02a.webp",
@@ -719,7 +719,73 @@
           "src": "https://midwaymadness.org/stage/pb-image-4df437eee1f1a0a29d6b.webp",
           "alt": "",
           "title": "",
-          "context": "12Windranger"
+          "context": "13Windranger"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-b541f301d292a4bf4e6d.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-4749cf4871ef37af16bf.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-5261f9fd1547c842b5a6.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-ecaaff8c762b4a2fef0f.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-19b38e497beb9114a158.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-fdef80c9420857e76032.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-315fa64021ec8a30c166.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-63794f24001a8c40cdf1.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-2c26c632e947d19ba57e.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-b7638fd1e8118aa04fc6.webp",
+          "alt": "Scattering Prism",
+          "title": "Scattering Prism",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-3e8047503e845d0e0f64.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-338ece28f0cae388241f.webp",
@@ -734,37 +800,7 @@
           "context": "Team"
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-77b2085cd60ed716b503.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-3f12afd3fcbf20aebaa0.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-fdef80c9420857e76032.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-e7e8de5c02673cebaeeb.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-f63248639aa4ecfeffcb.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-a9d10217828953b629ee.webp",
+          "src": "https://midwaymadness.org/stage/pb-image-994bba183774f45527fc.webp",
           "alt": "",
           "title": "",
           "context": ""
@@ -776,7 +812,157 @@
           "context": ""
         },
         {
+          "src": "https://midwaymadness.org/stage/pb-image-a1f430d689500bcdf3b3.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-ff627d4aba2049eeb638.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-748540943ac82e54136a.webp",
+          "alt": "Seed Repeater",
+          "title": "Seed Repeater",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-e82e5af2373733f699b1.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-18d20850c4ee7069c766.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-a65e6b0c05a92f12e835.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-8970f939a7e80513390c.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-d097eac0c4268203b7a9.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-629f4bc375bc599d9f60.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-cbe0c8058221c2eb30eb.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-89485c68604762845cf8.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-e16e7fe81873187612f1.webp",
+          "alt": "Skeletal Grimoire",
+          "title": "Skeletal Grimoire",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-b0b54c523babf40b5148.webp",
+          "alt": "Phoenix Ash",
+          "title": "Phoenix Ash",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-075614e1e8a8a9f922a3.webp",
+          "alt": "Ball of Light",
+          "title": "Ball of Light",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-fce7ca3ea30ccbb1c84e.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-3f12afd3fcbf20aebaa0.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-86f3592af99c3b27c8e4.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-f63248639aa4ecfeffcb.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-e7e8de5c02673cebaeeb.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-20aa2d1d5462e4500ec2.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-75810a2a3004cd8e2f1e.webp",
+          "alt": "Cluster Charge",
+          "title": "Cluster Charge",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-3e5bbf5232f41578ab85.webp",
+          "alt": "Gorgon's Gem",
+          "title": "Gorgon's Gem",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-e6619c3b4fd23ace274f.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-81aaabe83ec42188e46f.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
           "src": "https://midwaymadness.org/stage/pb-image-1a8418b68bc65563270f.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-4d4788b8397caa3b4d1a.webp",
           "alt": "",
           "title": "",
           "context": ""
@@ -788,9 +974,225 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-748540943ac82e54136a.webp",
-          "alt": "Seed Repeater",
-          "title": "Seed Repeater",
+          "src": "https://midwaymadness.org/stage/pb-image-0fa05c9d974f5df02d03.webp",
+          "alt": "Olympian Gauntlets",
+          "title": "Olympian Gauntlets",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-825fba64429abad1c670.webp",
+          "alt": "Shodo Tanto",
+          "title": "Shodo Tanto",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-20faa96abc5c2877dda9.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-b52c280fa2d9f870d2ba.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-b3671c88c5ba0d541abc.webp",
+          "alt": "Flak Bombs",
+          "title": "Flak Bombs",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-c7cc76b2d806c2773dae.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-52a15a7798945676d928.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-d3e9c62ab71da1991492.webp",
+          "alt": "Training Scope",
+          "title": "Training Scope",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-77b2085cd60ed716b503.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-e7a4653cc84c023e2009.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-eccf5fb83f0cf7789727.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-bf401c99ec7816ba2b83.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-ebafd5d273ee2ba18b32.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-b93db08811501e5de618.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-962fa0cc47631f5de1dd.webp",
+          "alt": "Colosseum",
+          "title": "Colosseum",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-c9336437236c41bfea1b.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-96119b9d65ccd0fb0f19.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-e23afa84727d37036fc8.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-3341d60427d7525722aa.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-8ab93412993ceb1e749b.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-85553739240cc4ebb53d.webp",
+          "alt": "Stonehall Gauntlet",
+          "title": "Stonehall Gauntlet",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-baeebe122f2447ec4d84.webp",
+          "alt": "Fishing Pole",
+          "title": "Fishing Pole",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-7959570d2ea22d2e669a.webp",
+          "alt": "Aggron's Lucky Tibia",
+          "title": "Aggron's Lucky Tibia",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-0848756162982763f99e.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-9127227e3a1f3b787bed.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-1c567f3278073c0e8e2f.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-f54d6b2e337bda4c6c66.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-b2079d00f4b6e1e2630d.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-1664d5451196e839f26e.webp",
+          "alt": "",
+          "title": "",
+          "context": "Team"
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-8f4f9045c8ce5b309251.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-6699cd1a5aa2b3be46d1.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-e95ed4838effa9abe4a3.webp",
+          "alt": "",
+          "title": "",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-eeba2d12e2c7dda6e2f1.webp",
+          "alt": "Berserker's Kit",
+          "title": "Berserker's Kit",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-c4cc8d83e791dca24ac7.webp",
+          "alt": "Old Pebble",
+          "title": "Old Pebble",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-6bf20995af7582d934fb.webp",
+          "alt": "Flightless Tachi",
+          "title": "Flightless Tachi",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-6993b4794f583891cc6c.webp",
+          "alt": "Paragon's Hammer",
+          "title": "Paragon's Hammer",
+          "context": ""
+        },
+        {
+          "src": "https://midwaymadness.org/stage/pb-image-a9d10217828953b629ee.webp",
+          "alt": "",
+          "title": "",
           "context": ""
         },
         {
@@ -806,52 +1208,10 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-1664d5451196e839f26e.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-eccf5fb83f0cf7789727.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-6413427158cd3df13f02.webp",
           "alt": "",
           "title": "",
           "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-18d20850c4ee7069c766.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-b52c280fa2d9f870d2ba.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-315fa64021ec8a30c166.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-994bba183774f45527fc.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-63794f24001a8c40cdf1.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-0208d97c2a688a548687.webp",
@@ -872,18 +1232,6 @@
           "context": "Team"
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-3e8047503e845d0e0f64.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-e6619c3b4fd23ace274f.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-cd89bf6e7228f231474f.webp",
           "alt": "",
           "title": "",
@@ -896,19 +1244,7 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-629f4bc375bc599d9f60.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-ee520fcea8f1f278dbe0.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-b2079d00f4b6e1e2630d.webp",
           "alt": "",
           "title": "",
           "context": ""
@@ -932,34 +1268,10 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-ecaaff8c762b4a2fef0f.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-9a9f76df784cbfba6731.webp",
           "alt": "",
           "title": "",
           "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-cbe0c8058221c2eb30eb.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-b93db08811501e5de618.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-19b38e497beb9114a158.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-be4b4d4d66c8929ce35a.webp",
@@ -972,12 +1284,6 @@
           "alt": "Splintered Bolt",
           "title": "Splintered Bolt",
           "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-f54d6b2e337bda4c6c66.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-aa01898142a37b145138.webp",
@@ -1004,31 +1310,7 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-e7a4653cc84c023e2009.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-d097eac0c4268203b7a9.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-8ab93412993ceb1e749b.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-bbd7b86469916cc093b6.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-9127227e3a1f3b787bed.webp",
           "alt": "",
           "title": "",
           "context": ""
@@ -1046,34 +1328,10 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-5261f9fd1547c842b5a6.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-a1f430d689500bcdf3b3.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-4d4788b8397caa3b4d1a.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-203b5618f5e40e3063f0.webp",
           "alt": "Jaw of the Vile",
           "title": "Jaw of the Vile",
           "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-20faa96abc5c2877dda9.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
         },
         {
           "src": "https://midwaymadness.org/stage/pb-image-9b7e1359c2018f348d46.webp",
@@ -1118,19 +1376,7 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-c7cc76b2d806c2773dae.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-255709e6cd7e4cc13d32.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-6699cd1a5aa2b3be46d1.webp",
           "alt": "",
           "title": "",
           "context": ""
@@ -1178,231 +1424,9 @@
           "context": ""
         },
         {
-          "src": "https://midwaymadness.org/stage/pb-image-e16e7fe81873187612f1.webp",
-          "alt": "Skeletal Grimoire",
-          "title": "Skeletal Grimoire",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-e82e5af2373733f699b1.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-81aaabe83ec42188e46f.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
           "src": "https://midwaymadness.org/stage/pb-image-918cc0668796d4c0a315.webp",
           "alt": "",
           "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-96119b9d65ccd0fb0f19.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-bf1674367037d9188988.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-baeebe122f2447ec4d84.webp",
-          "alt": "Fishing Pole",
-          "title": "Fishing Pole",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-c4cc8d83e791dca24ac7.webp",
-          "alt": "Old Pebble",
-          "title": "Old Pebble",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-0b9ae6c1cb581e22709d.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-68e5394007ed6bf06b95.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-a0f04dce83c061d3f3d4.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-a65e6b0c05a92f12e835.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-453c96cf2f6ac4a1a09b.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-dd83c803ddd9aeb703c9.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-32480f5d2ce6a6fc611d.webp",
-          "alt": "Warped Saw",
-          "title": "Warped Saw",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-3e5bbf5232f41578ab85.webp",
-          "alt": "Gorgon's Gem",
-          "title": "Gorgon's Gem",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-f35d1c47669ac7b7b00c.webp",
-          "alt": "Claszureme Cloak",
-          "title": "Claszureme Cloak",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-dd25657dc7e49956d36a.webp",
-          "alt": "Shopkeeper's Favor",
-          "title": "Shopkeeper's Favor",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-aa04977e5fcb5121bfcb.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-8adfa1d5490a7ff0de61.webp",
-          "alt": "Keen Beacon",
-          "title": "Keen Beacon",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-18f2b6a80d481312fece.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-a6fd8fecc6b9dc3e4133.webp",
-          "alt": "Bladed Fletchettes",
-          "title": "Bladed Fletchettes",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-aca729343a6de89348a0.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-c9336437236c41bfea1b.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-f0b2317796236237cdaf.webp",
-          "alt": "Total Rebuke",
-          "title": "Total Rebuke",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-b4883fcc020cad88734a.webp",
-          "alt": "Oyo Malt Draught",
-          "title": "Oyo Malt Draught",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-2c4cdd1eaa6b1802439b.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-48ef934d98a87f351a14.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-962fa0cc47631f5de1dd.webp",
-          "alt": "Colosseum",
-          "title": "Colosseum",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-e5368315c5c081f09772.webp",
-          "alt": "Rigwarl's Backplate",
-          "title": "Rigwarl's Backplate",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-b5d48b71e34b9fbf30e0.webp",
-          "alt": "",
-          "title": "",
-          "context": "Team"
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-b7638fd1e8118aa04fc6.webp",
-          "alt": "Scattering Prism",
-          "title": "Scattering Prism",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-ec0eb989c6990032e729.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-2dce724a5f03ac7c30a1.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-862e1475113649cec0ff.webp",
-          "alt": "Boomstick",
-          "title": "Boomstick",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-40d6393b2609ed9b2a9e.webp",
-          "alt": "Circlet of the Omniscience",
-          "title": "Circlet of the Omniscience",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-e458b9d805e31f859379.webp",
-          "alt": "",
-          "title": "",
-          "context": ""
-        },
-        {
-          "src": "https://midwaymadness.org/stage/pb-image-075614e1e8a8a9f922a3.webp",
-          "alt": "Ball of Light",
-          "title": "Ball of Light",
           "context": ""
         },
         {
@@ -1412,7 +1436,7 @@
           "context": "midwaymadnessDota 2 Midway of Madness guides · Unofficial fan siteAboutBuildsLeaderboardBuild PlannerStrange Exchange PlannerHow to PlayImport MatchMy publicationsPrivacyTermsSuggest a feature"
         }
       ],
-      "fetchedAt": "2026-12-11T01:31:24.759Z"
+      "fetchedAt": "2026-12-11T03:20:46.997Z"
     },
     "antiques": {
       "url": "https://midwaymadness.org/antiques",
@@ -1432,7 +1456,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:31:24.837Z"
+      "fetchedAt": "2026-12-11T03:20:47.071Z"
     },
     "bosses": {
       "url": "https://midwaymadness.org/bosses",
@@ -1542,7 +1566,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-11T01:31:24.875Z"
+      "fetchedAt": "2026-12-11T03:20:47.144Z"
     }
   },
   "note": "Community source snapshots. Images are linked from their original publishers. Verify patch-specific details in game."
