@@ -30,9 +30,30 @@
     return `<div class="ref-item-list">${list.map((item,i)=>`<article class="ref-item-row"><img src="${esc(itemIcon(item))}" alt="" loading="lazy" onerror="this.classList.add('ref-icon-missing')"><div class="ref-item-main"><b>${esc(RU[item] || item)}</b>${RU[item]?`<small>${esc(item)}</small>`:""}</div><span class="ref-item-rank">${i+1}</span></article>`).join("")}</div><p class="ref-note">Предметы из меты героя StatsDota. Это не порядок покупки и не гарантия победы.</p>`;
   }
   function sectionByText(part) {
-    return [...document.querySelectorAll("#hero-profile-content .hero-data-section")]
-      .find(x => $("h3",x)?.textContent.toLowerCase().includes(part.toLowerCase()));
-  }
+  return [...document.querySelectorAll("#hero-profile-content .hero-data-section")]
+    .find(x =>
+      x.dataset.refSection === part ||
+      $("h3",x)?.textContent.toLowerCase().includes(part.toLowerCase())
+    );
+}
+
+function setSection(part, heading, html) {
+  const section = sectionByText(part);
+  if (!section) return;
+
+  section.dataset.refSection = part;
+
+  section.querySelectorAll(":scope > .ref-section-content")
+    .forEach(x => x.remove());
+
+  const wrap = document.createElement("div");
+  wrap.className = "ref-section-content";
+  wrap.innerHTML = html;
+  section.append(wrap);
+
+  const h = $("h3",section);
+  if (h) h.textContent = heading;
+}
   function setSection(part, heading, html) {
     const section = sectionByText(part);
     if (!section) return;
