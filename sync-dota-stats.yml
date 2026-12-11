@@ -1,0 +1,31 @@
+name: Sync Midway of Madness stats
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install parser
+        run: npm install --no-save cheerio
+      - name: Fetch StatsDota data
+        run: node scripts/sync-dota-stats.mjs
+      - name: Commit refreshed stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/dota-stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Midway of Madness hero stats"
+            git push
+          fi

@@ -1,3 +1,4 @@
+let LIVE_STATS = { heroes: {}, checkedAt: null, sampleRuns: null };
 const DB = {
   heroes: [
     ["Bex & Bogg","free","Интеллект","Бесплатный герой Act II Finale",null],
@@ -67,6 +68,26 @@ function renderHeroes(){
  $("#hero-count").textContent=`Показано ${rows.length} из ${DB.heroes.length}`;
  $("#heroes-list").innerHTML=rows.map(heroCard).join("")||'<p class="muted">Ничего не найдено.</p>';
 }
+function statText(value, suffix=""){
+ return value===null||value===undefined||value==="" ? "—" : `${value}${suffix}`;
+}
+function renderHeroStats(name){
+ const s=LIVE_STATS.heroes?.[name];
+ if(!s) return `
+  <div class="hero-stat"><b>—</b><span>Винрейт команды</span></div>
+  <div class="hero-stat"><b>—</b><span>Доля забегов</span></div>
+  <div class="hero-stat"><b>—</b><span>Средний уровень</span></div>
+  <div class="hero-stat"><b>—</b><span>Смертей за забег</span></div>
+  <div class="rank-stats"><span>Забегов <b>—</b></span><span>Обновлено <b>—</b></span></div>
+  <p class="data-note">Загружаем статистику из StatsDota. Если данных пока нет, проверь страницу источника.</p>`;
+ return `
+  <div class="hero-stat"><b>${statText(s.winRate,"%")}</b><span>Винрейт команды</span></div>
+  <div class="hero-stat"><b>${statText(s.runShare,"%")}</b><span>Доля забегов</span></div>
+  <div class="hero-stat"><b>${statText(s.avgLevel)}</b><span>Средний уровень</span></div>
+  <div class="hero-stat"><b>${statText(s.deaths)}</b><span>Смертей за забег</span></div>
+  <div class="rank-stats"><span>Забегов <b>${s.runsLabel||"—"}</b></span><span>95% интервал <b>${s.ci?`±${s.ci}%`:"—"}</b></span></div>
+  <p class="data-note">Выборка StatsDota · обновлено ${LIVE_STATS.checkedAt?new Date(LIVE_STATS.checkedAt).toLocaleString("ru-RU"):"—"}. Это победа команды над финальным боссом, а не винрейт обычного матчмейкинга.</p>`;
+}
 function openHeroProfile(name){
  const h=DB.heroes.find(x=>x.name===name); if(!h)return;
  const slug=h.slug;
@@ -83,10 +104,8 @@ function openHeroProfile(name){
     <div class="hero-banner-shade"></div>
     <div class="hero-banner-title"><span>POKROV DOTA · ПРОФИЛЬ ГЕРОЯ</span><h2>${esc(h.name)}</h2><p>${esc(h.attr)} · ${h.tier==="free"?"Бесплатный герой":"Открывается за 100 шестерёнок"}</p></div>
    </div>
-   <div class="hero-dashboard-stats">
-    ${stat("Винрейт")}${stat("Пикрейт")}${stat("Сила / рейтинг")}${stat("Количество забегов")}
-    <div class="rank-stats"><span>Herald–Archon <b>—</b></span><span>Legend–Ancient <b>—</b></span><span>Divine–Immortal <b>—</b></span></div>
-    <p class="data-note">Статистика по конкретному герою пока не загружена. Цифры не подменяются примерными значениями.</p>
+   <div class="hero-dashboard-stats" id="hero-live-stats">
+    ${renderHeroStats(h.name)}
    </div>
    <section class="hero-data-section">
     <h3>⬡ РЕЛИКВИИ — ТОП-6 ПО ПОРЯДКУ</h3>
@@ -145,6 +164,25 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeHeroProfile();}
 renderHeroes();renderSouvenirs();
 $("#bosses-list").innerHTML=DB.bosses.map(x=>card(x,"☠",x.tag)).join("");
 $("#sources-list").innerHTML=DB.sources.map(x=>card(x,"↗",x.label)).join("");
+async function loadLiveStats(){
+ try{
+  const response=await fetch("./data/dota-stats.json?ts="+Date.now(),{cache:"no-store"});
+  if(!response.ok)throw new Error("Stats file unavailable");
+  const data=await response.json();
+  LIVE_STATS={heroes:data.heroes||{},checkedAt:data.checkedAt||null,sampleRuns:data.sampleRuns||null};
+  const openName=$("#hero-profile-content")?.querySelector(".hero-banner-title h2")?.textContent;
+  if(openName){
+   const hero=DB.heroes.find(h=>h.name===openName);
+   if(hero) $("#hero-live-stats").innerHTML=renderHeroStats(hero.name);
+  }
+  const count=Object.keys(LIVE_STATS.heroes).length;
+  const sync=$("#sync-label");
+  if(sync) sync.textContent=`Статистика: ${count} героев`;
+ }catch(e){
+  console.warn("StatsDota sync unavailable",e);
+ }
+}
+
 async function loadOfficialNews(){
  const target=$("#official-news");
  try{
@@ -157,6 +195,7 @@ async function loadOfficialNews(){
  }catch(e){target.innerHTML='<p class="muted">Лента пока не загружена. Запусти GitHub Actions после публикации файлов.</p>';}
 }
 loadOfficialNews();
+loadLiveStats();
 $("#check-update").addEventListener("click",async()=>{
  const out=$("#app-update-result");out.textContent="Проверяю…";
  try{const r=await fetch("./version.json?ts="+Date.now(),{cache:"no-store"});const v=await r.json();out.textContent=`Установлена версия ${v.version}. Последнее обновление: ${v.updatedAt}.`;}

@@ -13,7 +13,7 @@
 <header class="topbar">
   <div class="brand-mark">PD</div>
   <div class="brand-copy"><strong>POKROV DOTA</strong><span>DARK CARNIVAL · ACT II</span></div>
-  <div class="sync-pill"><i></i><span id="sync-label">База v0.6.0</span></div>
+  <div class="sync-pill"><i></i><span id="sync-label">База v0.7.0</span></div>
 </header>
 <main>
   <section class="hero">
@@ -32,14 +32,14 @@
   </nav>
   <section id="view-home" class="view">
     <div class="section-head"><div><small>БАЗА ЗНАНИЙ</small><h2>POKROV DOTA</h2></div><span class="live-dot">●</span></div>
-    <div class="stats"><div><b>4</b><span>игрока в команде</span></div><div><b>v0.6.0</b><span>версия приложения</span></div><div><b>6 ч</b><span>интервал проверки новостей</span></div></div>
+    <div class="stats"><div><b>4</b><span>игрока в команде</span></div><div><b>v0.7.0</b><span>версия приложения</span></div><div><b>6 ч</b><span>интервал проверки новостей</span></div></div>
     <div class="tiles">
       <button class="tile" data-go="heroes"><span>♟</span><b>Герои</b><small>Портреты и роли</small></button>
-      <button class="tile" data-go="builds"><span>⚒</span><b>Сборки</b><small>Статистика и планировщик</small></button>
+      <button class="tile" data-go="builds"><span>⚒</span><b>Сборки</b><small>Статистика и сборки</small></button>
       <button class="tile" data-go="souvenirs"><span>✦</span><b>Сувениры</b><small>Каталог и эффекты</small></button>
       <button class="tile" data-go="bosses"><span>☠</span><b>Боссы</b><small>Механики и тактики</small></button>
     </div>
-    <div class="notice"><b>Статус данных</b><p>Это справочник сообщества, не официальный продукт Valve. Патч-зависимые сведения нужно сверять с игрой. Автоматический сборщик обновляет ленту новостей, но не характеристики героев, сувениры или сборки.</p></div>
+    <div class="notice"><b>Статус данных</b><p>Это справочник сообщества, не официальный продукт Valve. Патч-зависимые сведения нужно сверять с игрой. Автоматически обновляется статистика героев режима из StatsDota. Данные по сувенирам, реликвиям и напарникам пока не предоставляет источник.</p></div>
     <div class="section-head"><div><small>ЖУРНАЛ</small><h2>Официальные новости Dota 2</h2></div></div>
     <div id="official-news" class="list"><p class="muted">Новости появятся после первого запуска GitHub Actions.</p></div>
   </section>
@@ -53,7 +53,7 @@
   <section id="view-builds" class="view hidden">
     <div class="section-head"><div><small>МЕТА РЕЖИМА</small><h2>Сборки</h2></div></div>
     <div class="notice"><b>Важно</b><p>Сборки обычного матчмейкинга Dota 2 не равны сборкам для Midway of Madness. Ниже — внешние справочники и статистика; не все данные можно автоматически импортировать в POKROV DOTA.</p></div>
-    <article class="entry"><div class="entry-icon">↗</div><div class="entry-body"><b>StatsDota — статистика забегов</b><p>Сборки героев и показатели побед по режиму, если данные доступны на стороне сервиса.</p><a href="https://statsdota.com/en/events/balagan-bezumiya" target="_blank" rel="noopener noreferrer">Открыть StatsDota ↗</a></div></article>
+    <article class="entry"><div class="entry-icon">↗</div><div class="entry-body"><b>StatsDota — статистика забегов</b><p>Сборки героев и показатели побед по режиму, если данные доступны на стороне сервиса.</p><a href="https://statsdota.com/en/events/balagan-bezumiya" target="_blank" rel="noopener noreferrer">Открыть StatsDota ↗</a><p>Данные и методология: StatsDota. POKROV DOTA — независимый фан-проект.</p></div></article>
     <article class="entry"><div class="entry-icon">✦</div><div class="entry-body"><b>Midway of Madness Compendium</b><p>Сторонний каталог героев, сувениров, аугментов и предметов режима.</p><a href="https://midwaymadness.org/" target="_blank" rel="noopener noreferrer">Открыть Compendium ↗</a></div></article>
   </section>
   <section id="view-souvenirs" class="view hidden"><div class="section-head"><div><small>КОЛЛЕКЦИЯ ЭФФЕКТОВ</small><h2>Сувениры</h2></div></div><input class="search" id="souvenir-search" type="search" placeholder="Поиск сувенира…"><div id="souvenirs-list" class="list"></div></section>

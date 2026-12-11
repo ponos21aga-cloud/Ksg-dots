@@ -1,0 +1,8 @@
+{
+  "source": "StatsDota",
+  "sourceUrl": "https://statsdota.com/en/events/balagan-bezumiya",
+  "checkedAt": null,
+  "sampleRuns": null,
+  "heroes": {},
+  "note": "Пустой снимок до первого успешного запуска GitHub Actions. Данные режима не смешиваются с обычной рейтинговой Dota 2."
+}
