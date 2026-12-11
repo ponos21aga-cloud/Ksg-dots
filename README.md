@@ -24,8 +24,6 @@
 - Источник: публичный Steam Web API для Dota 2 (AppID 570).
 - Для коммитов workflow требуется Settings → Actions → General → Workflow permissions → Read and write permissions.
 
-## Публикация
-Распакуй архив и загрузи содержимое в корень репозитория `Ksg-dots`, заменив одноимённые файлы и добавив новые папки `.github`, `scripts`, `data`. Не загружай ZIP внутрь репозитория как единственный файл. После коммита дождись успешного GitHub Pages deployment.
 
 Адрес GitHub Pages останется прежним: https://ponos21aga-cloud.github.io/Ksg-dots/
 
