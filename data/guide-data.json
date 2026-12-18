@@ -1,6 +1,6 @@
 {
   "source": "StatsDota + Midway of Madness Compendium",
-  "checkedAt": "2026-12-17T23:42:22.184Z",
+  "checkedAt": "2026-12-18T00:12:17.110Z",
   "pages": {
     "meta": {
       "url": "https://statsdota.com/en/events/balagan-bezumiya/meta",
@@ -798,7 +798,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-17T23:42:18.649Z"
+      "fetchedAt": "2026-12-18T00:12:16.272Z"
     },
     "builds": {
       "url": "https://midwaymadness.org/builds",
@@ -1730,7 +1730,7 @@
           "context": "midwaymadnessDota 2 Midway of Madness guides · Unofficial fan siteAboutBuildsLeaderboardBuild PlannerStrange Exchange PlannerMidway of Madness Antique Recipes18 Event NPCs GuideHow to PlayImport MatchMy publicationsPrivacyTermsSuggest a featureJoin Discord"
         }
       ],
-      "fetchedAt": "2026-12-17T23:42:21.658Z"
+      "fetchedAt": "2026-12-18T00:12:16.884Z"
     },
     "antiques": {
       "url": "https://midwaymadness.org/antiques",
@@ -1750,7 +1750,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-17T23:42:21.888Z"
+      "fetchedAt": "2026-12-18T00:12:16.935Z"
     },
     "bosses": {
       "url": "https://midwaymadness.org/bosses",
@@ -1860,7 +1860,7 @@
           "context": ""
         }
       ],
-      "fetchedAt": "2026-12-17T23:42:22.183Z"
+      "fetchedAt": "2026-12-18T00:12:17.109Z"
     }
   },
   "note": "Community source snapshots. Images are linked from their original publishers. Verify patch-specific details in game."
