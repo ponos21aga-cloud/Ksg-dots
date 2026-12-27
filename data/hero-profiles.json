@@ -1,7 +1,7 @@
 {
   "source": "StatsDota",
   "sourceUrl": "https://statsdota.com/en/events/balagan-bezumiya",
-  "checkedAt": "2026-12-27T09:20:19.107Z",
+  "checkedAt": "2026-12-27T10:06:32.173Z",
   "heroes": {
     "Bex & Bogg": {
       "name": "Bex & Bogg",
@@ -17,9 +17,9 @@
       "name": "Crystal Maiden",
       "stats": {
         "runShare": 11.7,
-        "runs": 4968,
-        "runsLabel": "4,968",
-        "winRate": 39.5,
+        "runs": 4990,
+        "runsLabel": "4,990",
+        "winRate": 39.4,
         "ci": 1.4,
         "avgLevel": 20.5,
         "deaths": 7.4
@@ -35,9 +35,9 @@
       "name": "Dark Seer",
       "stats": {
         "runShare": 10.4,
-        "runs": 4420,
-        "runsLabel": "4,420",
-        "winRate": 43.3,
+        "runs": 4423,
+        "runsLabel": "4,423",
+        "winRate": 43.2,
         "ci": 1.5,
         "avgLevel": 21.7,
         "deaths": 7.7
@@ -58,9 +58,9 @@
       "name": "Gyrocopter",
       "stats": {
         "runShare": 16.2,
-        "runs": 6904,
-        "runsLabel": "6,904",
-        "winRate": 40.4,
+        "runs": 6902,
+        "runsLabel": "6,902",
+        "winRate": 40.3,
         "ci": 1.2,
         "avgLevel": 20.7,
         "deaths": 8.4
@@ -76,8 +76,8 @@
       "name": "Hoodwink",
       "stats": {
         "runShare": 13.1,
-        "runs": 5554,
-        "runsLabel": "5,554",
+        "runs": 5571,
+        "runsLabel": "5,571",
         "winRate": 42,
         "ci": 1.3,
         "avgLevel": 20.7,
@@ -99,9 +99,9 @@
       "name": "Kunkka",
       "stats": {
         "runShare": 17.1,
-        "runs": 7283,
-        "runsLabel": "7,283",
-        "winRate": 42,
+        "runs": 7280,
+        "runsLabel": "7,280",
+        "winRate": 42.1,
         "ci": 1.1,
         "avgLevel": 21.6,
         "deaths": 7.6
@@ -122,11 +122,11 @@
       "name": "Legion Commander",
       "stats": {
         "runShare": 26.6,
-        "runs": 11325,
-        "runsLabel": "11,325",
-        "winRate": 52.3,
+        "runs": 11332,
+        "runsLabel": "11,332",
+        "winRate": 52.2,
         "ci": 0.9,
-        "avgLevel": 22.2,
+        "avgLevel": 22.3,
         "deaths": 7.9
       },
       "meta": {
@@ -145,9 +145,9 @@
       "name": "Lina",
       "stats": {
         "runShare": 18.5,
-        "runs": 7858,
-        "runsLabel": "7,858",
-        "winRate": 38.9,
+        "runs": 7860,
+        "runsLabel": "7,860",
+        "winRate": 39,
         "ci": 1.1,
         "avgLevel": 20.7,
         "deaths": 7.8
@@ -162,9 +162,9 @@
     "Timbersaw": {
       "name": "Timbersaw",
       "stats": {
-        "runShare": 13.6,
-        "runs": 5797,
-        "runsLabel": "5,797",
+        "runShare": 13.7,
+        "runs": 5812,
+        "runsLabel": "5,812",
         "winRate": 45.7,
         "ci": 1.3,
         "avgLevel": 21.9,
@@ -185,12 +185,12 @@
     "Axe": {
       "name": "Axe",
       "stats": {
-        "runShare": 14.7,
-        "runs": 6269,
-        "runsLabel": "6,269",
-        "winRate": 43.4,
+        "runShare": 14.8,
+        "runs": 6281,
+        "runsLabel": "6,281",
+        "winRate": 43.3,
         "ci": 1.2,
-        "avgLevel": 21.9,
+        "avgLevel": 21.8,
         "deaths": 8.2
       },
       "meta": {
@@ -203,9 +203,9 @@
     "Kez": {
       "name": "Kez",
       "stats": {
-        "runShare": 14.3,
-        "runs": 6091,
-        "runsLabel": "6,091",
+        "runShare": 14.4,
+        "runs": 6121,
+        "runsLabel": "6,121",
         "winRate": 45,
         "ci": 1.2,
         "avgLevel": 20.6,
@@ -222,9 +222,9 @@
       "name": "Largo",
       "stats": {
         "runShare": 7.4,
-        "runs": 3153,
-        "runsLabel": "3,153",
-        "winRate": 48.3,
+        "runs": 3144,
+        "runsLabel": "3,144",
+        "winRate": 48.6,
         "ci": 1.7,
         "avgLevel": 21.2,
         "deaths": 5.7
@@ -244,10 +244,10 @@
     "Marci": {
       "name": "Marci",
       "stats": {
-        "runShare": 8.8,
-        "runs": 3764,
-        "runsLabel": "3,764",
-        "winRate": 48.5,
+        "runShare": 8.9,
+        "runs": 3789,
+        "runsLabel": "3,789",
+        "winRate": 48.4,
         "ci": 1.6,
         "avgLevel": 21.6,
         "deaths": 7.4
@@ -268,9 +268,9 @@
       "name": "Mirana",
       "stats": {
         "runShare": 9.4,
-        "runs": 4012,
-        "runsLabel": "4,012",
-        "winRate": 43,
+        "runs": 4018,
+        "runsLabel": "4,018",
+        "winRate": 42.8,
         "ci": 1.5,
         "avgLevel": 20,
         "deaths": 6.9
@@ -291,8 +291,8 @@
       "name": "Muerta",
       "stats": {
         "runShare": 14.4,
-        "runs": 6106,
-        "runsLabel": "6,106",
+        "runs": 6118,
+        "runsLabel": "6,118",
         "winRate": 39.7,
         "ci": 1.2,
         "avgLevel": 19.8,
@@ -314,8 +314,8 @@
       "name": "Snapfire",
       "stats": {
         "runShare": 19.2,
-        "runs": 8183,
-        "runsLabel": "8,183",
+        "runs": 8192,
+        "runsLabel": "8,192",
         "winRate": 44.3,
         "ci": 1.1,
         "avgLevel": 21.5,
@@ -332,9 +332,9 @@
       "name": "Sniper",
       "stats": {
         "runShare": 23.3,
-        "runs": 9924,
-        "runsLabel": "9,924",
-        "winRate": 43.1,
+        "runs": 9914,
+        "runsLabel": "9,914",
+        "winRate": 43,
         "ci": 1,
         "avgLevel": 21.8,
         "deaths": 8.1
@@ -350,9 +350,9 @@
       "name": "Techies",
       "stats": {
         "runShare": 9.1,
-        "runs": 3853,
-        "runsLabel": "3,853",
-        "winRate": 41.8,
+        "runs": 3856,
+        "runsLabel": "3,856",
+        "winRate": 42,
         "ci": 1.6,
         "avgLevel": 20.4,
         "deaths": 7
@@ -368,9 +368,9 @@
       "name": "Troll Warlord",
       "stats": {
         "runShare": 13.8,
-        "runs": 5877,
-        "runsLabel": "5,877",
-        "winRate": 44.3,
+        "runs": 5878,
+        "runsLabel": "5,878",
+        "winRate": 44.2,
         "ci": 1.3,
         "avgLevel": 21.1,
         "deaths": 8.4
@@ -385,10 +385,10 @@
     "Venomancer": {
       "name": "Venomancer",
       "stats": {
-        "runShare": 10.2,
-        "runs": 4320,
-        "runsLabel": "4,320",
-        "winRate": 43.2,
+        "runShare": 10.1,
+        "runs": 4310,
+        "runsLabel": "4,310",
+        "winRate": 43.1,
         "ci": 1.5,
         "avgLevel": 21.5,
         "deaths": 7.3
@@ -409,9 +409,9 @@
       "name": "Void Spirit",
       "stats": {
         "runShare": 11.3,
-        "runs": 4822,
-        "runsLabel": "4,822",
-        "winRate": 45.8,
+        "runs": 4831,
+        "runsLabel": "4,831",
+        "winRate": 45.7,
         "ci": 1.4,
         "avgLevel": 21.2,
         "deaths": 7
@@ -427,8 +427,8 @@
       "name": "Arc Warden",
       "stats": {
         "runShare": 8.3,
-        "runs": 3543,
-        "runsLabel": "3,543",
+        "runs": 3546,
+        "runsLabel": "3,546",
         "winRate": 44.9,
         "ci": 1.6,
         "avgLevel": 20.6,
@@ -445,9 +445,9 @@
       "name": "Dawnbreaker",
       "stats": {
         "runShare": 11.5,
-        "runs": 4877,
-        "runsLabel": "4,877",
-        "winRate": 41.9,
+        "runs": 4906,
+        "runsLabel": "4,906",
+        "winRate": 42,
         "ci": 1.4,
         "avgLevel": 20.4,
         "deaths": 7.8
@@ -463,11 +463,11 @@
       "name": "Dazzle",
       "stats": {
         "runShare": 8.8,
-        "runs": 3752,
-        "runsLabel": "3,752",
+        "runs": 3751,
+        "runsLabel": "3,751",
         "winRate": 41.9,
         "ci": 1.6,
-        "avgLevel": 19.7,
+        "avgLevel": 19.8,
         "deaths": 6.5
       },
       "meta": {
@@ -481,9 +481,9 @@
       "name": "Invoker",
       "stats": {
         "runShare": 10.6,
-        "runs": 4528,
-        "runsLabel": "4,528",
-        "winRate": 37.7,
+        "runs": 4519,
+        "runsLabel": "4,519",
+        "winRate": 37.8,
         "ci": 1.4,
         "avgLevel": 19.5,
         "deaths": 6.9
@@ -499,11 +499,11 @@
       "name": "Keeper of the Light",
       "stats": {
         "runShare": 8.1,
-        "runs": 3439,
-        "runsLabel": "3,439",
-        "winRate": 43.4,
+        "runs": 3448,
+        "runsLabel": "3,448",
+        "winRate": 43.3,
         "ci": 1.7,
-        "avgLevel": 20.5,
+        "avgLevel": 20.4,
         "deaths": 5.9
       },
       "meta": {
@@ -517,12 +517,12 @@
       "name": "Mars",
       "stats": {
         "runShare": 11.8,
-        "runs": 5008,
-        "runsLabel": "5,008",
-        "winRate": 45.7,
+        "runs": 5004,
+        "runsLabel": "5,004",
+        "winRate": 45.5,
         "ci": 1.4,
         "avgLevel": 21.7,
-        "deaths": 6.5
+        "deaths": 6.4
       },
       "meta": {
         "teamWinShare": null,
@@ -535,9 +535,9 @@
       "name": "Oracle",
       "stats": {
         "runShare": 9.2,
-        "runs": 3920,
-        "runsLabel": "3,920",
-        "winRate": 45.1,
+        "runs": 3914,
+        "runsLabel": "3,914",
+        "winRate": 45,
         "ci": 1.6,
         "avgLevel": 19.7,
         "deaths": 6.3
@@ -553,8 +553,8 @@
       "name": "Spirit Breaker",
       "stats": {
         "runShare": 12.3,
-        "runs": 5243,
-        "runsLabel": "5,243",
+        "runs": 5229,
+        "runsLabel": "5,229",
         "winRate": 35.9,
         "ci": 1.3,
         "avgLevel": 20.8,
@@ -571,11 +571,11 @@
       "name": "Ursa",
       "stats": {
         "runShare": 10.7,
-        "runs": 4571,
-        "runsLabel": "4,571",
-        "winRate": 42.7,
+        "runs": 4574,
+        "runsLabel": "4,574",
+        "winRate": 42.6,
         "ci": 1.4,
-        "avgLevel": 20.7,
+        "avgLevel": 20.6,
         "deaths": 8.3
       },
       "meta": {
@@ -588,9 +588,9 @@
     "Windranger": {
       "name": "Windranger",
       "stats": {
-        "runShare": 15,
-        "runs": 6394,
-        "runsLabel": "6,394",
+        "runShare": 14.9,
+        "runs": 6358,
+        "runsLabel": "6,358",
         "winRate": 46.9,
         "ci": 1.2,
         "avgLevel": 21.6,
